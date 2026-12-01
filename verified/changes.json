@@ -13,7 +13,7 @@
   "modified": "This fork of legal-sources was modified by Fraser Matcham from 20 November 2026."
  },
  "schema_version": 1,
- "generated_at": "2026-11-30T15:48:12Z",
+ "generated_at": "2026-12-01T07:04:33Z",
  "window_days": 90,
  "sources": {
   "EU/ConsolidatedLegislation": {
@@ -37,9 +37,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-11-30T15:48:12Z",
-   "last_success": "2026-11-30T15:48:12Z",
-   "items_count": 150
+   "checked_at": "2026-12-01T07:04:33Z",
+   "last_success": "2026-12-01T07:04:33Z",
+   "items_count": 148
   },
   "IE/Acts": {
    "name": "Irish Statute Database",
@@ -60,9 +60,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-11-30T15:48:12Z",
-   "last_success": "2026-11-30T15:48:12Z",
-   "items_count": 54
+   "checked_at": "2026-12-01T07:04:33Z",
+   "last_success": "2026-12-01T07:04:33Z",
+   "items_count": 55
   },
   "UK/LegislationGovUK": {
    "name": "UK Legislation",
@@ -88,15 +88,60 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-11-30T15:48:12Z",
-   "last_success": "2026-11-30T15:48:12Z",
-   "items_count": 156
+   "checked_at": "2026-12-01T07:04:33Z",
+   "last_success": "2026-12-01T07:04:33Z",
+   "items_count": 162
   }
  },
  "skipped": {},
  "truncated": false,
- "items_count": 360,
+ "items_count": 365,
  "items": [
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1256",
+   "kind": "statutory_instrument",
+   "title": "The Wireless Telegraphy (Licence Award) Regulations 2026",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1256"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1254",
+   "kind": "statutory_instrument",
+   "title": "The Morgan Offshore Wind Project and Morecambe Offshore Windfarm Transmission Assets Order 2026",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1254"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "nisr/2026/208",
+   "kind": "statutory_instrument",
+   "title": "The Cycle Routes (Amendment No. 2) Order (Northern Ireland) 2026",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "url": "https://www.legislation.gov.uk/nisr/2026/208"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/act/40",
+   "kind": "act",
+   "title": "Short-Term Letting and Tourism Act 2026 - Not yet available",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/act/40/enacted/en/pdf"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1255",
+   "kind": "statutory_instrument",
+   "title": "The Aviation Security (Instructors, Training Providers and Validators) Regulations 2026",
+   "date": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1255"
+  },
   {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1253",
@@ -108,12 +153,30 @@
   },
   {
    "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1250",
+   "kind": "statutory_instrument",
+   "title": "The Aviation Security (Smaller Aerodromes) Order 2026",
+   "date": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1250"
+  },
+  {
+   "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1249",
    "kind": "statutory_instrument",
    "title": "The Sentencing Act 2026 (Commencement No. 7) Regulations 2026",
    "date": "2026-11-30",
    "first_seen": "2026-11-30",
    "url": "https://www.legislation.gov.uk/uksi/2026/1249"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1248",
+   "kind": "statutory_instrument",
+   "title": "The Crime and Policing Act 2026 (Youth Diversion Orders: Statutory Guidance) (England and Wales) Regulations 2026",
+   "date": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1248"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -3358,30 +3421,12 @@
    "date": "2026-09-02",
    "first_seen": "2026-11-20",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1257-20260902"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02002A0430(04)-20260901",
-   "kind": "consolidated_version",
-   "title": "Agreement between the European Community and the Swiss Confederation on trade in agricultural products",
-   "date": "2026-09-01",
-   "first_seen": "2026-11-20",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02002A0430%2804%29-20260901"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02016R2070-20260901",
-   "kind": "consolidated_version",
-   "title": "Commission Implementing Regulation (EU) 2016/2070 of 14 September 2016 laying down implementing technical standards for templates, definitions and IT-solutions to be used by institutions when reporting to the European Banking Authority and to competent authorities in accordance with Article 78(2) of Directive 2013/36/EU of the European Parliament and of the Council (Text with EEA relevance)",
-   "date": "2026-09-01",
-   "first_seen": "2026-11-20",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02016R2070-20260901"
   }
  ],
  "state": {
   "IE/Acts": {
    "seen": {
-    "eli/2026/act": "1-39",
+    "eli/2026/act": "1-40",
     "eli/2026/si": "1-71,73-601"
    }
   }
