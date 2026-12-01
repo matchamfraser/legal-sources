@@ -13,7 +13,7 @@
   "modified": "This fork of legal-sources was modified by Fraser Matcham from 20 November 2026."
  },
  "schema_version": 1,
- "generated_at": "2026-12-01T07:04:33Z",
+ "generated_at": "2026-12-01T22:53:18Z",
  "window_days": 90,
  "sources": {
   "EU/ConsolidatedLegislation": {
@@ -37,9 +37,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-01T07:04:33Z",
-   "last_success": "2026-12-01T07:04:33Z",
-   "items_count": 148
+   "checked_at": "2026-12-01T22:53:18Z",
+   "last_success": "2026-12-01T22:53:18Z",
+   "items_count": 152
   },
   "IE/Acts": {
    "name": "Irish Statute Database",
@@ -60,9 +60,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-01T07:04:33Z",
-   "last_success": "2026-12-01T07:04:33Z",
-   "items_count": 55
+   "checked_at": "2026-12-01T22:53:18Z",
+   "last_success": "2026-12-01T22:53:18Z",
+   "items_count": 81
   },
   "UK/LegislationGovUK": {
    "name": "UK Legislation",
@@ -88,15 +88,60 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-01T07:04:33Z",
-   "last_success": "2026-12-01T07:04:33Z",
-   "items_count": 162
+   "checked_at": "2026-12-01T22:53:18Z",
+   "last_success": "2026-12-01T22:53:18Z",
+   "items_count": 169
   }
  },
  "skipped": {},
  "truncated": false,
- "items_count": 365,
+ "items_count": 402,
  "items": [
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1265",
+   "kind": "statutory_instrument",
+   "title": "The Oaklands Farm Solar Park (Amendment) Order 2026",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1265"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1264",
+   "kind": "statutory_instrument",
+   "title": "The Non-Domestic Rating (Alteration of Lists and Appeals) (England) (Amendment) Regulations 2026",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1264"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1262",
+   "kind": "statutory_instrument",
+   "title": "The Local Government (Structural Changes) (Miscellaneous Amendments and Modification) Regulations 2026",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1262"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1261",
+   "kind": "statutory_instrument",
+   "title": "The Free Zones (Revocation and Amendment) Order 2026",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1261"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1259",
+   "kind": "statutory_instrument",
+   "title": "The Official Controls (Extension of Transitional Periods) (Amendment) Regulations 2026",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1259"
+  },
   {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1256",
@@ -117,12 +162,264 @@
   },
   {
    "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1251",
+   "kind": "statutory_instrument",
+   "title": "The Social Security Contributions (Payment for Cancelled, Moved or Curtailed Shift) Regulations 2026",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1251"
+  },
+  {
+   "source": "UK/LegislationGovUK",
    "id": "nisr/2026/208",
    "kind": "statutory_instrument",
    "title": "The Cycle Routes (Amendment No. 2) Order (Northern Ireland) 2026",
    "date": "2026-12-01",
    "first_seen": "2026-12-01",
    "url": "https://www.legislation.gov.uk/nisr/2026/208"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "nia/2026/11",
+   "kind": "act",
+   "title": "Dilapidation Act (Northern Ireland) 2026",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01",
+   "url": "https://www.legislation.gov.uk/nia/2026/11"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/627",
+   "kind": "statutory_instrument",
+   "title": "Social Welfare (Temporary Provisions) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/627/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/626",
+   "kind": "statutory_instrument",
+   "title": "European Union (Planning and Development) (Renewable Energy Directive) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/626/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/625",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Prescribed Persons and Information – Urban Development Zones) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/625/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/624",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Prescribed Authorities – Strategic Development Zones) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/624/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/623",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Licensing on Public Roads) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/623/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/622",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Architectural Heritage) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/622/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/621",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Housing Supply – Exemption Certificates) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/621/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/620",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Major Accident) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/620/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/619",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Part 6) (Consultation with Environmental Protection Agency) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/619/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/618",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Part 6) (Transboundary Consultation) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/618/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/617",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Part 6) (Environmental Impact Assessment Portal) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/617/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/616",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Part 6) (Additional Information Retrospective Consent Application) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/616/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/615",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Part 6) (Appeals of Certain Screening and Examination Determinations) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/615/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/614",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Part 6) (Imperative Reasons of Overriding Public Interest Request) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/614/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/613",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Part 6) (Environmental Impact Assessment Report) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/613/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/612",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Part 6) (Prescribed Bodies) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/612/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/611",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Part 6) (Screening Classes, Thresholds, Criteria and Examination) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/611/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/610",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (An Coimisiún Pleanála – Appeals, Referrals and Administration) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/610/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/609",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Control of Development - An Coimisiún Pleanála) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/609/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/608",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Planning Authority Fees) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/608/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/607",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Disposal and Compensation) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/607/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/606",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Transitional Provisions) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/606/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/605",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (State Authority Development) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/605/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/604",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Local Authority Own Development) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/604/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/603",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Retention of Short-Term Letting) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/603/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/602",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Control of Development - Planning Authorities) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-01",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/602/made/en/pdf"
   },
   {
    "source": "IE/Acts",
@@ -213,6 +510,15 @@
    "date": "2026-11-30",
    "first_seen": "2026-11-30",
    "url": "https://www.legislation.gov.uk/nisr/2026/204"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02020R0683-20261129",
+   "kind": "consolidated_version",
+   "title": "Commission Implementing Regulation (EU) 2020/683 of 15 April 2020 implementing Regulation (EU) 2018/858 of the European Parliament and of the Council with regards to the administrative requirements for the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles",
+   "date": "2026-11-29",
+   "first_seen": "2026-12-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02020R0683-20261129"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -2100,6 +2406,15 @@
    "url": "https://www.legislation.gov.uk/nia/2026/10"
   },
   {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02019R0287-20261106",
+   "kind": "consolidated_version",
+   "title": "Regulation (EU) 2019/287 of the European Parliament and of the Council of 13 February 2019 implementing bilateral safeguard clauses and other mechanisms allowing for the temporary withdrawal of preferences in certain trade agreements concluded between the European Union and third countries",
+   "date": "2026-11-06",
+   "first_seen": "2026-12-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02019R0287-20261106"
+  },
+  {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1169",
    "kind": "statutory_instrument",
@@ -2305,6 +2620,24 @@
    "date": "2026-11-01",
    "first_seen": "2026-11-20",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02018R1882-20261101"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02009R0987-20261101",
+   "kind": "consolidated_version",
+   "title": "Regulation (EC) No 987/2009 of the European Parliament and of the Council of 16 September 2009 laying down the procedure for implementing Regulation (EC) No 883/2004 on the coordination of social security systems (Text with relevance for the EEA and for Switzerland)",
+   "date": "2026-11-01",
+   "first_seen": "2026-12-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02009R0987-20261101"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02004R0883-20261101",
+   "kind": "consolidated_version",
+   "title": "Regulation (EC) No 883/2004 of the European Parliament and of the Council of 29 April 2004 on the coordination of social security systems (Text with relevance for the EEA and for Switzerland)",
+   "date": "2026-11-01",
+   "first_seen": "2026-12-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02004R0883-20261101"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -3427,7 +3760,7 @@
   "IE/Acts": {
    "seen": {
     "eli/2026/act": "1-40",
-    "eli/2026/si": "1-71,73-601"
+    "eli/2026/si": "1-71,73-627"
    }
   }
  }
