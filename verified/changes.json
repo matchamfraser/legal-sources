@@ -13,7 +13,7 @@
   "modified": "This fork of legal-sources was modified by Fraser Matcham from 20 November 2026."
  },
  "schema_version": 1,
- "generated_at": "2026-12-02T13:58:53Z",
+ "generated_at": "2026-12-03T04:00:52Z",
  "window_days": 90,
  "sources": {
   "EU/ConsolidatedLegislation": {
@@ -35,11 +35,11 @@
    ],
    "date_read": "2026-11-20",
    "review_by": "2027-05-20",
-   "ok": true,
-   "error": null,
-   "checked_at": "2026-12-02T13:58:53Z",
+   "ok": false,
+   "error": "the publisher could not be reached",
+   "checked_at": "2026-12-03T04:00:52Z",
    "last_success": "2026-12-02T13:58:53Z",
-   "items_count": 151
+   "items_count": 150
   },
   "IE/Acts": {
    "name": "Irish Statute Database",
@@ -60,8 +60,8 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-02T13:58:53Z",
-   "last_success": "2026-12-02T13:58:53Z",
+   "checked_at": "2026-12-03T04:00:52Z",
+   "last_success": "2026-12-03T04:00:52Z",
    "items_count": 81
   },
   "UK/LegislationGovUK": {
@@ -88,15 +88,42 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-02T13:58:53Z",
-   "last_success": "2026-12-02T13:58:53Z",
-   "items_count": 172
+   "checked_at": "2026-12-03T04:00:52Z",
+   "last_success": "2026-12-03T04:00:52Z",
+   "items_count": 177
   }
  },
  "skipped": {},
  "truncated": false,
- "items_count": 404,
+ "items_count": 408,
  "items": [
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1260",
+   "kind": "statutory_instrument",
+   "title": "The Air Navigation (Dangerous Goods) (Amendment) Regulations 2026",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1260"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "nisr/2026/210",
+   "kind": "statutory_instrument",
+   "title": "The State Pension Revaluation for Transitional Pensions Order (Northern Ireland) 2026",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "url": "https://www.legislation.gov.uk/nisr/2026/210"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "nisr/2026/209",
+   "kind": "statutory_instrument",
+   "title": "The State Pension Debits and Credits (Revaluation) Order (Northern Ireland) 2026",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "url": "https://www.legislation.gov.uk/nisr/2026/209"
+  },
   {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1266",
@@ -108,12 +135,30 @@
   },
   {
    "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1263",
+   "kind": "statutory_instrument",
+   "title": "The Requirements for School Food and Drink Regulations 2026",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1263"
+  },
+  {
+   "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1258",
    "kind": "statutory_instrument",
    "title": "The Licensing Act 2003 (Permitted Temporary Activities) (Amendment) Order 2026",
    "date": "2026-12-02",
    "first_seen": "2026-12-02",
    "url": "https://www.legislation.gov.uk/uksi/2026/1258"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "ssi/2026/361",
+   "kind": "statutory_instrument",
+   "title": "The Qualifications Scotland and His Majesty’s Chief Inspector of Education in Scotland (Miscellaneous Listings) Regulations 2026",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "url": "https://www.legislation.gov.uk/ssi/2026/361"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -3763,15 +3808,6 @@
    "date": "2026-09-04",
    "first_seen": "2026-11-20",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02026D1279-20260904"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02021R0405-20260903",
-   "kind": "consolidated_version",
-   "title": "Commission Implementing Regulation (EU) 2021/405 of 24 March 2021 laying down the lists of third countries or regions thereof authorised for the entry into the Union of certain animals and goods intended for human consumption in accordance with Regulation (EU) 2017/625 of the European Parliament and of the Council (Text with EEA relevance)",
-   "date": "2026-09-03",
-   "first_seen": "2026-11-20",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02021R0405-20260903"
   }
  ],
  "state": {
