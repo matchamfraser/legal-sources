@@ -13,7 +13,7 @@
   "modified": "This fork of legal-sources was modified by Fraser Matcham from 20 November 2026."
  },
  "schema_version": 1,
- "generated_at": "2026-12-04T05:23:15Z",
+ "generated_at": "2026-12-04T23:21:55Z",
  "window_days": 90,
  "sources": {
   "EU/ConsolidatedLegislation": {
@@ -37,9 +37,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-04T05:23:15Z",
-   "last_success": "2026-12-04T05:23:15Z",
-   "items_count": 149
+   "checked_at": "2026-12-04T23:21:55Z",
+   "last_success": "2026-12-04T23:21:55Z",
+   "items_count": 143
   },
   "IE/Acts": {
    "name": "Irish Statute Database",
@@ -60,9 +60,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-04T05:23:15Z",
-   "last_success": "2026-12-04T05:23:15Z",
-   "items_count": 81
+   "checked_at": "2026-12-04T23:21:55Z",
+   "last_success": "2026-12-04T23:21:55Z",
+   "items_count": 91
   },
   "UK/LegislationGovUK": {
    "name": "UK Legislation",
@@ -88,15 +88,96 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-04T05:23:15Z",
-   "last_success": "2026-12-04T05:23:15Z",
-   "items_count": 184
+   "checked_at": "2026-12-04T23:21:55Z",
+   "last_success": "2026-12-04T23:21:55Z",
+   "items_count": 193
   }
  },
  "skipped": {},
  "truncated": false,
- "items_count": 414,
+ "items_count": 427,
  "items": [
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1273",
+   "kind": "statutory_instrument",
+   "title": "The Manston Airport Development Consent (Amendment) Order 2026",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1273"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1272",
+   "kind": "statutory_instrument",
+   "title": "The Data (Use and Access) Act 2025 (Commencement No. 11) Regulations 2026",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1272"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1270",
+   "kind": "statutory_instrument",
+   "title": "The Marine Licensing (Notices Appeals) (Amendment) Regulations 2026",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1270"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1269",
+   "kind": "statutory_instrument",
+   "title": "The Separation of Waste (England) (Amendment) Regulations 2026",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1269"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "ssi/2026/366",
+   "kind": "statutory_instrument",
+   "title": "The HGV Speed Limit (Variation) (Scotland) Regulations 2026",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "url": "https://www.legislation.gov.uk/ssi/2026/366"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "ssi/2026/365",
+   "kind": "statutory_instrument",
+   "title": "The Conservation of Salmon (Scotland) Amendment Regulations 2026",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "url": "https://www.legislation.gov.uk/ssi/2026/365"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "ssi/2026/364",
+   "kind": "statutory_instrument",
+   "title": "The Seed Potatoes (Scotland) Amendment Regulations 2026",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "url": "https://www.legislation.gov.uk/ssi/2026/364"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "ssi/2026/363",
+   "kind": "statutory_instrument",
+   "title": "The Razor Clams (Prohibition on Fishing and Landing) (Scotland) Revocation Order 2026",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "url": "https://www.legislation.gov.uk/ssi/2026/363"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "ssi/2026/362",
+   "kind": "statutory_instrument",
+   "title": "The Sea Fishing (Technical Measures) (Amendment) (Scotland) Regulations 2026",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "url": "https://www.legislation.gov.uk/ssi/2026/362"
+  },
   {
    "source": "UK/LegislationGovUK",
    "id": "nisr/2026/211",
@@ -114,6 +195,96 @@
    "date": "2026-12-04",
    "first_seen": "2026-12-04",
    "url": "https://www.legislation.gov.uk/nisr/2026/207"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/637",
+   "kind": "statutory_instrument",
+   "title": "Local Government Act 2001 (Section 142) (Security Allowance for Local Authority Members) (Amendment) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-04",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/637/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/636",
+   "kind": "statutory_instrument",
+   "title": "Statistics (Gender Balance in Business Survey) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-04",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/636/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/635",
+   "kind": "statutory_instrument",
+   "title": "Short-Term Letting and Tourism Act 2026 (Commencement) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-04",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/635/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/634",
+   "kind": "statutory_instrument",
+   "title": "Housing and Residential Tenancies (Miscellaneous Provisions) Act 2026 (Commencement) (No. 4) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-04",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/634/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/633",
+   "kind": "statutory_instrument",
+   "title": "European Union (Restrictive Measures concerning Ukraine) (No. 17) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-04",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/633/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/632",
+   "kind": "statutory_instrument",
+   "title": "Appointment of Special Adviser (Minister of State at the Department of Transport) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-04",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/632/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/631",
+   "kind": "statutory_instrument",
+   "title": "Guardianship of Infants and Child Care (Amendment) Act 2026 (Commencement) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-04",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/631/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/630",
+   "kind": "statutory_instrument",
+   "title": "Tourist Traffic (Short-Term Letting Prescribed Fees) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-04",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/630/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/629",
+   "kind": "statutory_instrument",
+   "title": "District Court (Civil Restraining Orders) Rules 2026",
+   "date": null,
+   "first_seen": "2026-12-04",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/629/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/628",
+   "kind": "statutory_instrument",
+   "title": "Health Act 1970 (Section 67E) (Prescription of Age Ranges for Contraceptive Services Without Charge) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-04",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/628/made/en/pdf"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -2758,15 +2929,6 @@
   },
   {
    "source": "EU/ConsolidatedLegislation",
-   "id": "02009R0987-20261101",
-   "kind": "consolidated_version",
-   "title": "Regulation (EC) No 987/2009 of the European Parliament and of the Council of 16 September 2009 laying down the procedure for implementing Regulation (EC) No 883/2004 on the coordination of social security systems (Text with relevance for the EEA and for Switzerland)",
-   "date": "2026-11-01",
-   "first_seen": "2026-12-01",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02009R0987-20261101"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
    "id": "02004R0883-20261101",
    "kind": "consolidated_version",
    "title": "Regulation (EC) No 883/2004 of the European Parliament and of the Council of 29 April 2004 on the coordination of social security systems (Text with relevance for the EEA and for Switzerland)",
@@ -3109,24 +3271,6 @@
   },
   {
    "source": "EU/ConsolidatedLegislation",
-   "id": "02014R0269-20261015",
-   "kind": "consolidated_version",
-   "title": "Council Regulation (EU) No 269/2014 of 17 March 2014 concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine",
-   "date": "2026-10-15",
-   "first_seen": "2026-11-20",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014R0269-20261015"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02014D0145-20261015",
-   "kind": "consolidated_version",
-   "title": "Council Decision 2014/145/CFSP of 17 March 2014 concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine",
-   "date": "2026-10-15",
-   "first_seen": "2026-11-20",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014D0145-20261015"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
    "id": "02018D1544-20261014",
    "kind": "consolidated_version",
    "title": "Council Decision (CFSP) 2018/1544 of 15 October 2018 concerning restrictive measures against the proliferation and use of chemical weapons",
@@ -3214,24 +3358,6 @@
    "date": "2026-10-12",
    "first_seen": "2026-11-20",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02016D0849-20261012"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02014R0269-20261012",
-   "kind": "consolidated_version",
-   "title": "Council Regulation (EU) No 269/2014 of 17 March 2014 concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine",
-   "date": "2026-10-12",
-   "first_seen": "2026-11-20",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014R0269-20261012"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02014D0145-20261012",
-   "kind": "consolidated_version",
-   "title": "Council Decision 2014/145/CFSP of 17 March 2014 concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine",
-   "date": "2026-10-12",
-   "first_seen": "2026-11-20",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014D0145-20261012"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -3439,15 +3565,6 @@
    "date": "2026-10-01",
    "first_seen": "2026-11-20",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013D0700-20261001"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02012R0649-20261001",
-   "kind": "consolidated_version",
-   "title": "Regulation (EU) No 649/2012 of the European Parliament and of the Council of 4 July 2012 concerning the export and import of hazardous chemicals (recast) (Text with EEA relevance)",
-   "date": "2026-10-01",
-   "first_seen": "2026-11-20",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02012R0649-20261001"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -3868,7 +3985,7 @@
   "IE/Acts": {
    "seen": {
     "eli/2026/act": "1-40",
-    "eli/2026/si": "1-71,73-627"
+    "eli/2026/si": "1-71,73-637"
    }
   }
  }
