@@ -13,7 +13,7 @@
   "modified": "This fork of legal-sources was modified by Fraser Matcham from 20 November 2026."
  },
  "schema_version": 1,
- "generated_at": "2026-12-09T01:56:59Z",
+ "generated_at": "2026-12-09T18:04:31Z",
  "window_days": 90,
  "sources": {
   "EU/ConsolidatedLegislation": {
@@ -37,9 +37,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-09T01:56:59Z",
-   "last_success": "2026-12-09T01:56:59Z",
-   "items_count": 147
+   "checked_at": "2026-12-09T18:04:31Z",
+   "last_success": "2026-12-09T18:04:31Z",
+   "items_count": 148
   },
   "IE/Acts": {
    "name": "Irish Statute Database",
@@ -60,9 +60,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-09T01:56:59Z",
-   "last_success": "2026-12-09T01:56:59Z",
-   "items_count": 92
+   "checked_at": "2026-12-09T18:04:31Z",
+   "last_success": "2026-12-09T18:04:31Z",
+   "items_count": 94
   },
   "UK/LegislationGovUK": {
    "name": "UK Legislation",
@@ -88,15 +88,114 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-09T01:56:59Z",
-   "last_success": "2026-12-09T01:56:59Z",
-   "items_count": 208
+   "checked_at": "2026-12-09T18:04:31Z",
+   "last_success": "2026-12-09T18:04:31Z",
+   "items_count": 219
   }
  },
  "skipped": {},
  "truncated": false,
- "items_count": 447,
+ "items_count": 461,
  "items": [
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1300",
+   "kind": "statutory_instrument",
+   "title": "The Access to the Countryside (Coastal Margin) (Weybourne to Hunstanton) Order 2026",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1300"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1296",
+   "kind": "statutory_instrument",
+   "title": "The Northern Ireland Elections (Combined Polls 2027) Regulations 2026",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1296"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1292",
+   "kind": "statutory_instrument",
+   "title": "The Lifelong Learning (Student Support) (Amendment of Fees and Awards etc.) (Amendment) Regulations 2026",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1292"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1291",
+   "kind": "statutory_instrument",
+   "title": "The Data Protection Act 2018 (Competent Authorities) Regulations 2026",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1291"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1290",
+   "kind": "statutory_instrument",
+   "title": "The Local Supported Housing Strategies (Specified Date) Regulations 2026",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1290"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1284",
+   "kind": "statutory_instrument",
+   "title": "The Wireless Telegraphy (Register) (Amendment) Regulations 2026",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1284"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1283",
+   "kind": "statutory_instrument",
+   "title": "The Wireless Telegraphy (Mobile Spectrum Trading) (Amendment) Regulations 2026",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1283"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1279",
+   "kind": "statutory_instrument",
+   "title": "The Digital Markets, Competition and Consumers Act 2024 (Subscription Contracts) (Consequential Amendments) Regulations 2026",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1279"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1277",
+   "kind": "statutory_instrument",
+   "title": "The Wireless Telegraphy (Limitation of Number of Licences) Order 2026",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1277"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1275",
+   "kind": "statutory_instrument",
+   "title": "The Consumer Subscription Contracts (Cancellation and Information) Regulations 2026",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1275"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "ssi/2026/369",
+   "kind": "statutory_instrument",
+   "title": "The A90 Trunk Road (Invergowrie, Dundee) (Temporary Prohibition on Use, Waiting, Loading and Unloading) Order 2026",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "url": "https://www.legislation.gov.uk/ssi/2026/369"
+  },
   {
    "source": "IE/Acts",
    "id": "eli/2026/si/638",
@@ -105,6 +204,24 @@
    "date": null,
    "first_seen": "2026-12-09",
    "url": "https://www.irishstatutebook.ie/eli/2026/si/638/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/72",
+   "kind": "statutory_instrument",
+   "title": "Planning and Development (Short Term Letting – Planning and Development Act 2000) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-09",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/72/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/act/41",
+   "kind": "act",
+   "title": "Broadcasting (Amendment) Act 2026 - Not yet available",
+   "date": null,
+   "first_seen": "2026-12-09",
+   "url": "https://www.irishstatutebook.ie/eli/2026/act/41/enacted/en/pdf"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -1136,7 +1253,7 @@
    "source": "IE/Acts",
    "id": "eli/2026/act/39",
    "kind": "act",
-   "title": "Media Regulation Act 2026 - Not yet available",
+   "title": "Media Regulation Act 2026 - HTML version not yet available",
    "date": null,
    "first_seen": "2026-11-27",
    "url": "https://www.irishstatutebook.ie/eli/2026/act/39/enacted/en/pdf"
@@ -2206,6 +2323,15 @@
    "date": "2026-11-19",
    "first_seen": "2026-11-21",
    "url": "https://www.legislation.gov.uk/wsi/2026/136"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02014A0830(01)-20261119",
+   "kind": "consolidated_version",
+   "title": "Association Agreement between the European Union and the European Atomic Energy Community and their Member States, of the one part, and the Republic of Moldova, of the other part",
+   "date": "2026-11-19",
+   "first_seen": "2026-12-09",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014A0830%2801%29-20261119"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -4164,8 +4290,8 @@
  "state": {
   "IE/Acts": {
    "seen": {
-    "eli/2026/act": "1-40",
-    "eli/2026/si": "1-71,73-638"
+    "eli/2026/act": "1-41",
+    "eli/2026/si": "1-638"
    }
   }
  }
