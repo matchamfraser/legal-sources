@@ -13,7 +13,7 @@
   "modified": "This fork of legal-sources was modified by Fraser Matcham from 20 November 2026."
  },
  "schema_version": 1,
- "generated_at": "2026-12-08T15:42:26Z",
+ "generated_at": "2026-12-09T01:56:59Z",
  "window_days": 90,
  "sources": {
   "EU/ConsolidatedLegislation": {
@@ -37,9 +37,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-08T15:42:26Z",
-   "last_success": "2026-12-08T15:42:26Z",
-   "items_count": 146
+   "checked_at": "2026-12-09T01:56:59Z",
+   "last_success": "2026-12-09T01:56:59Z",
+   "items_count": 147
   },
   "IE/Acts": {
    "name": "Irish Statute Database",
@@ -60,9 +60,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-08T15:42:26Z",
-   "last_success": "2026-12-08T15:42:26Z",
-   "items_count": 91
+   "checked_at": "2026-12-09T01:56:59Z",
+   "last_success": "2026-12-09T01:56:59Z",
+   "items_count": 92
   },
   "UK/LegislationGovUK": {
    "name": "UK Legislation",
@@ -88,15 +88,33 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-08T15:42:26Z",
-   "last_success": "2026-12-08T15:42:26Z",
+   "checked_at": "2026-12-09T01:56:59Z",
+   "last_success": "2026-12-09T01:56:59Z",
    "items_count": 208
   }
  },
  "skipped": {},
  "truncated": false,
- "items_count": 445,
+ "items_count": 447,
  "items": [
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/638",
+   "kind": "statutory_instrument",
+   "title": "Circular Economy and Miscellaneous Provisions Act 2022 (Section 15) (Commencement) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-09",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/638/made/en/pdf"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02000D0532-20261209",
+   "kind": "consolidated_version",
+   "title": "Commission Decision of 3 May 2000 replacing Decision 94/3/EC establishing a list of wastes pursuant to Article 1(a) of Council Directive 75/442/EEC on waste and Council Decision 94/904/EC establishing a list of hazardous waste pursuant to Article 1(4) of Council Directive 91/689/EEC on hazardous waste (notified under document number C(2000) 1147) (Text with EEA relevance) (2000/532/EC)",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02000D0532-20261209"
+  },
   {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1289",
@@ -4147,7 +4165,7 @@
   "IE/Acts": {
    "seen": {
     "eli/2026/act": "1-40",
-    "eli/2026/si": "1-71,73-637"
+    "eli/2026/si": "1-71,73-638"
    }
   }
  }
