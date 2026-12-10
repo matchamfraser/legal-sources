@@ -13,7 +13,7 @@
   "modified": "This fork of legal-sources was modified by Fraser Matcham from 20 November 2026."
  },
  "schema_version": 1,
- "generated_at": "2026-12-09T18:04:31Z",
+ "generated_at": "2026-12-10T06:19:38Z",
  "window_days": 90,
  "sources": {
   "EU/ConsolidatedLegislation": {
@@ -37,9 +37,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-09T18:04:31Z",
-   "last_success": "2026-12-09T18:04:31Z",
-   "items_count": 148
+   "checked_at": "2026-12-10T06:19:38Z",
+   "last_success": "2026-12-10T06:19:38Z",
+   "items_count": 151
   },
   "IE/Acts": {
    "name": "Irish Statute Database",
@@ -60,8 +60,8 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-09T18:04:31Z",
-   "last_success": "2026-12-09T18:04:31Z",
+   "checked_at": "2026-12-10T06:19:38Z",
+   "last_success": "2026-12-10T06:19:38Z",
    "items_count": 94
   },
   "UK/LegislationGovUK": {
@@ -88,15 +88,60 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-09T18:04:31Z",
-   "last_success": "2026-12-09T18:04:31Z",
-   "items_count": 219
+   "checked_at": "2026-12-10T06:19:38Z",
+   "last_success": "2026-12-10T06:19:38Z",
+   "items_count": 224
   }
  },
  "skipped": {},
  "truncated": false,
- "items_count": 461,
+ "items_count": 469,
  "items": [
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1297",
+   "kind": "statutory_instrument",
+   "title": "The Crime and Policing Act 2026 (Commencement No. 6) Regulations 2026",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1297"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "nisr/2026/218",
+   "kind": "statutory_instrument",
+   "title": "The Seed Marketing (Amendment) Regulations (Northern Ireland) 2026",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://www.legislation.gov.uk/nisr/2026/218"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "nisr/2026/217",
+   "kind": "statutory_instrument",
+   "title": "The Dilapidation (2026 Act) (Commencement) Order (Northern Ireland) 2026",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://www.legislation.gov.uk/nisr/2026/217"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "nisr/2026/216",
+   "kind": "statutory_instrument",
+   "title": "The Greenhouse Gas Emissions Trading Scheme (Amendment) Regulations (Northern Ireland) 2026",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://www.legislation.gov.uk/nisr/2026/216"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "nisr/2026/215",
+   "kind": "statutory_instrument",
+   "title": "The Discretionary Support (Amendment) (Fuel as a Grant) Regulations (Northern Ireland) 2026",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://www.legislation.gov.uk/nisr/2026/215"
+  },
   {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1300",
@@ -1257,6 +1302,15 @@
    "date": null,
    "first_seen": "2026-11-27",
    "url": "https://www.irishstatutebook.ie/eli/2026/act/39/enacted/en/pdf"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02014R0833-20261127",
+   "kind": "consolidated_version",
+   "title": "Council Regulation (EU) No 833/2014 of 31 July 2014 concerning restrictive measures in view of Russia's actions destabilising the situation in Ukraine",
+   "date": "2026-11-27",
+   "first_seen": "2026-12-10",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014R0833-20261127"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -2524,6 +2578,15 @@
   },
   {
    "source": "EU/ConsolidatedLegislation",
+   "id": "02023D2682-20261116",
+   "kind": "consolidated_version",
+   "title": "Council Decision (CSFP) 2023/2682 of 27 November 2023 on an assistance measure under the European Peace Facility to support military actors and navies of coastal states involved in maritime security operations in the Gulf of Guinea",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-10",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023D2682-20261116"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
    "id": "02024D2643-20261116",
    "kind": "consolidated_version",
    "title": "Council Decision (CFSP) 2024/2643 of 8 October 2024 concerning restrictive measures in view of Russia’s destabilising activities",
@@ -2539,6 +2602,15 @@
    "date": "2026-11-16",
    "first_seen": "2026-11-28",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R2642-20261116"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02020D1999-20261116",
+   "kind": "consolidated_version",
+   "title": "Council Decision (CFSP) 2020/1999 of 7 December 2020 concerning restrictive measures against serious human rights violations and abuses",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-10",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02020D1999-20261116"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -3379,6 +3451,15 @@
   },
   {
    "source": "EU/ConsolidatedLegislation",
+   "id": "02016D0610-20261026",
+   "kind": "consolidated_version",
+   "title": "Council Decision (CFSP) 2016/610 of 19 April 2016 on a European Union Military Assistance Mission in the Central African Republic (EUMAM RCA)",
+   "date": "2026-10-26",
+   "first_seen": "2026-12-10",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02016D0610-20261026"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
    "id": "02025D0609-20261026",
    "kind": "consolidated_version",
    "title": "Council Decision (CFSP) 2025/609 of 24 March 2025 on an assistance measure under the European Peace Facility to support the Armed Forces of Mauritania",
@@ -4072,6 +4153,15 @@
   },
   {
    "source": "EU/ConsolidatedLegislation",
+   "id": "02011D0486-20260924",
+   "kind": "consolidated_version",
+   "title": "Council Decision 2011/486/CFSP of 1 August 2011 concerning restrictive measures directed against certain individuals, groups, undertakings and entities in view of the situation in Afghanistan",
+   "date": "2026-09-24",
+   "first_seen": "2026-12-10",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011D0486-20260924"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
    "id": "02015R0340-20260924",
    "kind": "consolidated_version",
    "title": "Commission Regulation (EU) 2015/340 of 20 February 2015 laying down technical requirements and administrative procedures relating to air traffic controllers' licences and certificates pursuant to Regulation (EC) No 216/2008 of the European Parliament and of the Council, amending Commission Implementing Regulation (EU) No 923/2012 and repealing Commission Regulation (EU) No 805/2011 (Text with EEA…",
@@ -4267,24 +4357,6 @@
    "date": "2026-09-12",
    "first_seen": "2026-11-20",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02017R2394-20260912"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02019R1242-20260910",
-   "kind": "consolidated_version",
-   "title": "Regulation (EU) 2019/1242 of the European Parliament and of the Council of 20 June 2019 setting CO2 emission performance standards for new heavy-duty vehicles and amending Regulations (EC) No 595/2009 and (EU) 2018/956 of the European Parliament and of the Council and Council Directive 96/53/EC (Text with EEA relevance)",
-   "date": "2026-09-10",
-   "first_seen": "2026-11-20",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02019R1242-20260910"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02025D1160-20260910",
-   "kind": "consolidated_version",
-   "title": "Commission Implementing Decision (EU) 2025/1160 of 5 June 2025 concerning certain emergency measures relating to sheep pox and goat pox in Bulgaria and repealing Implementing Decision (EU) 2025/948 (notified under document C(2025) 3705) (Only the Bulgarian text is authentic) (Text with EEA relevance)",
-   "date": "2026-09-10",
-   "first_seen": "2026-11-20",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02025D1160-20260910"
   }
  ],
  "state": {
