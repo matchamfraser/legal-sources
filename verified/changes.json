@@ -13,7 +13,7 @@
   "modified": "This fork of legal-sources was modified by Fraser Matcham from 20 November 2026."
  },
  "schema_version": 1,
- "generated_at": "2026-12-10T06:19:38Z",
+ "generated_at": "2026-12-10T19:55:00Z",
  "window_days": 90,
  "sources": {
   "EU/ConsolidatedLegislation": {
@@ -37,9 +37,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-10T06:19:38Z",
-   "last_success": "2026-12-10T06:19:38Z",
-   "items_count": 151
+   "checked_at": "2026-12-10T19:55:00Z",
+   "last_success": "2026-12-10T19:55:00Z",
+   "items_count": 161
   },
   "IE/Acts": {
    "name": "Irish Statute Database",
@@ -60,8 +60,8 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-10T06:19:38Z",
-   "last_success": "2026-12-10T06:19:38Z",
+   "checked_at": "2026-12-10T19:55:00Z",
+   "last_success": "2026-12-10T19:55:00Z",
    "items_count": 94
   },
   "UK/LegislationGovUK": {
@@ -88,15 +88,105 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-10T06:19:38Z",
-   "last_success": "2026-12-10T06:19:38Z",
-   "items_count": 224
+   "checked_at": "2026-12-10T19:55:00Z",
+   "last_success": "2026-12-10T19:55:00Z",
+   "items_count": 238
   }
  },
  "skipped": {},
  "truncated": false,
- "items_count": 469,
+ "items_count": 493,
  "items": [
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1314",
+   "kind": "statutory_instrument",
+   "title": "The International Fund for Agricultural Development (Thirteenth Replenishment) Order 2026",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1314"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1310",
+   "kind": "statutory_instrument",
+   "title": "The Electronic Monitoring (Responsible Persons) (Miscellaneous) (Amendment) Regulations 2026",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1310"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1309",
+   "kind": "statutory_instrument",
+   "title": "The International Claims Commission for Ukraine (Immunities and Privileges) Order 2026",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1309"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1308",
+   "kind": "statutory_instrument",
+   "title": "The Education (Inspectors of Education and Training in Wales) Order 2026",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1308"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1307",
+   "kind": "statutory_instrument",
+   "title": "The Local Elections (Northern Ireland) (Uprating Election Expenses) Order 2026",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1307"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1306",
+   "kind": "statutory_instrument",
+   "title": "The Voter Identification (Amendment of List of Specified Documents) (Local Elections) (Northern Ireland) Order 2026",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1306"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1303",
+   "kind": "statutory_instrument",
+   "title": "The Child Trust Funds (Amendment) (No. 2) Regulations 2026",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1303"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1302",
+   "kind": "statutory_instrument",
+   "title": "The Financial Services and Markets Act 2023 (Digital Securities Sandbox) (Amendment) Regulations 2026",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1302"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1299",
+   "kind": "statutory_instrument",
+   "title": "The Excise Duties (Surcharges or Rebates) (Hydrocarbon Oils etc.) Order 2022 (Continuation) and Consequential Amendments Order 2026",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1299"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1298",
+   "kind": "statutory_instrument",
+   "title": "The Individual Savings Account (Amendment) (No. 4) Regulations 2026",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1298"
+  },
   {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1297",
@@ -105,6 +195,42 @@
    "date": "2026-12-10",
    "first_seen": "2026-12-10",
    "url": "https://www.legislation.gov.uk/uksi/2026/1297"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1295",
+   "kind": "statutory_instrument",
+   "title": "The Electoral Commission (Limit on Public Awareness Expenditure) Order 2026",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1295"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1294",
+   "kind": "statutory_instrument",
+   "title": "The Employment Tribunals (Early Conciliation: Exemptions and Rules of Procedure) (Amendment) (No. 2) Regulations 2026",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1294"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "ssi/2026/370",
+   "kind": "statutory_instrument",
+   "title": "The Private Residential Tenancies (Joint Tenancies) (Scotland) Regulations 2026",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://www.legislation.gov.uk/ssi/2026/370"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "ssi/2026/368",
+   "kind": "statutory_instrument",
+   "title": "The Land Reform (Scotland) Act 2025 (Commencement No. 2 and Transitory Provision) Regulations 2026",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://www.legislation.gov.uk/ssi/2026/368"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -141,6 +267,24 @@
    "date": "2026-12-10",
    "first_seen": "2026-12-10",
    "url": "https://www.legislation.gov.uk/nisr/2026/215"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02023R2297-20261210",
+   "kind": "consolidated_version",
+   "title": "Commission Implementing Regulation (EU) 2023/2297 of 26 October 2023 identifying neighbouring container transhipment ports pursuant to Directive 2003/87/EC of the European Parliament and of the Council (Text with EEA relevance)",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R2297-20261210"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02025R1127-20261210",
+   "kind": "consolidated_version",
+   "title": "Commission Implementing Regulation (EU) 2025/1127 of 6 June 2025 laying down rules for the application of Regulation (EU) 2023/1805 of the European Parliament and of the Council as regards of identifying neighbouring container transhipment ports",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02025R1127-20261210"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -263,7 +407,7 @@
    "source": "IE/Acts",
    "id": "eli/2026/act/41",
    "kind": "act",
-   "title": "Broadcasting (Amendment) Act 2026 - Not yet available",
+   "title": "Broadcasting (Amendment) Act 2026 - HTML version not yet available",
    "date": null,
    "first_seen": "2026-12-09",
    "url": "https://www.irishstatutebook.ie/eli/2026/act/41/enacted/en/pdf"
@@ -2389,6 +2533,15 @@
   },
   {
    "source": "EU/ConsolidatedLegislation",
+   "id": "02019R2090-20261119",
+   "kind": "consolidated_version",
+   "title": "Commission Delegated Regulation (EU) 2019/2090 of 19 June 2019 supplementing Regulation (EU) 2017/625 of the European Parliament and Council regarding cases of suspected or established non-compliance with Union rules applicable to the use or residues of pharmacologically active substances authorised in veterinary medicinal products or as feed additives or with Union rules applicable to the use or…",
+   "date": "2026-11-19",
+   "first_seen": "2026-12-10",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02019R2090-20261119"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
    "id": "02017R0117-20261119",
    "kind": "consolidated_version",
    "title": "Commission Delegated Regulation (EU) 2017/117 of 5 September 2016 establishing fisheries conservation measures for the protection of the marine environment in the Baltic Sea and repealing Delegated Regulation (EU) 2015/1778",
@@ -2541,6 +2694,15 @@
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02015D1814-20261117"
   },
   {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02025D1160-20261117",
+   "kind": "consolidated_version",
+   "title": "Commission Implementing Decision (EU) 2025/1160 of 5 June 2025 concerning certain emergency measures relating to sheep pox and goat pox in Bulgaria and repealing Implementing Decision (EU) 2025/948 (notified under document C(2025) 3705) (Only the Bulgarian text is authentic) (Text with EEA relevance)",
+   "date": "2026-11-17",
+   "first_seen": "2026-12-10",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02025D1160-20261117"
+  },
+  {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1193",
    "kind": "statutory_instrument",
@@ -2620,6 +2782,24 @@
    "date": "2026-11-16",
    "first_seen": "2026-11-20",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023D0941-20261116"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02019D0797-20261116",
+   "kind": "consolidated_version",
+   "title": "Council Decision (CFSP) 2019/797 of 17 May 2019 concerning restrictive measures against cyber-attacks threatening the Union or its Member States",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-10",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02019D0797-20261116"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02019R0796-20261116",
+   "kind": "consolidated_version",
+   "title": "Council Regulation (EU) 2019/796 of 17 May 2019 concerning restrictive measures against cyber-attacks threatening the Union or its Member States",
+   "date": "2026-11-16",
+   "first_seen": "2026-12-10",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02019R0796-20261116"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -3250,6 +3430,15 @@
    "date": "2026-11-05",
    "first_seen": "2026-11-20",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02002R0881-20261105"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02026R0467-20261104",
+   "kind": "consolidated_version",
+   "title": "Regulation (EU) 2026/467 of the European Parliament and of the Council of 24 February 2026 implementing enhanced cooperation on the establishment of the Ukraine Support Loan for 2026 and 2027",
+   "date": "2026-11-04",
+   "first_seen": "2026-12-10",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02026R0467-20261104"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -4009,6 +4198,24 @@
   },
   {
    "source": "EU/ConsolidatedLegislation",
+   "id": "02011R0540-20261001",
+   "kind": "consolidated_version",
+   "title": "Commission Implementing Regulation (EU) No 540/2011 of 25 May 2011 implementing Regulation (EC) No 1107/2009 of the European Parliament and of the Council as regards the list of approved active substances (Text with EEA relevance)",
+   "date": "2026-10-01",
+   "first_seen": "2026-12-10",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011R0540-20261001"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02025R0524-20261001",
+   "kind": "consolidated_version",
+   "title": "Commission Implementing Regulation (EU) 2025/524 of 20 March 2025 granting a Union authorisation for the biocidal product family Sodium hypochlorite Liquid disinfectant biocidal product family in accordance with Regulation (EU) No 528/2012 of the European Parliament and of the Council (Text with EEA relevance)",
+   "date": "2026-10-01",
+   "first_seen": "2026-12-10",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02025R0524-20261001"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
    "id": "02013D0354-20261001",
    "kind": "consolidated_version",
    "title": "Council Decision 2013/354/CFSP of 3 July 2013 on the European Union Police Mission for the Palestinian Territories (EUPOL COPPS)",
@@ -4150,6 +4357,15 @@
    "date": "2026-09-24",
    "first_seen": "2026-11-25",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024D1447-20260924"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02011R0753-20260924",
+   "kind": "consolidated_version",
+   "title": "Council Regulation (EU) No 753/2011 of 1 August 2011 concerning restrictive measures directed against certain individuals, groups, undertakings and entities in view of the situation in Afghanistan",
+   "date": "2026-09-24",
+   "first_seen": "2026-12-10",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011R0753-20260924"
   },
   {
    "source": "EU/ConsolidatedLegislation",
