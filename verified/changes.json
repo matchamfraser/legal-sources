@@ -13,7 +13,7 @@
   "modified": "This fork of legal-sources was modified by Fraser Matcham from 20 November 2026."
  },
  "schema_version": 1,
- "generated_at": "2026-12-10T19:55:00Z",
+ "generated_at": "2026-12-11T08:07:18Z",
  "window_days": 90,
  "sources": {
   "EU/ConsolidatedLegislation": {
@@ -37,9 +37,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-10T19:55:00Z",
-   "last_success": "2026-12-10T19:55:00Z",
-   "items_count": 161
+   "checked_at": "2026-12-11T08:07:18Z",
+   "last_success": "2026-12-11T08:07:18Z",
+   "items_count": 162
   },
   "IE/Acts": {
    "name": "Irish Statute Database",
@@ -60,9 +60,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-10T19:55:00Z",
-   "last_success": "2026-12-10T19:55:00Z",
-   "items_count": 94
+   "checked_at": "2026-12-11T08:07:18Z",
+   "last_success": "2026-12-11T08:07:18Z",
+   "items_count": 95
   },
   "UK/LegislationGovUK": {
    "name": "UK Legislation",
@@ -88,15 +88,51 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-10T19:55:00Z",
-   "last_success": "2026-12-10T19:55:00Z",
-   "items_count": 238
+   "checked_at": "2026-12-11T08:07:18Z",
+   "last_success": "2026-12-11T08:07:18Z",
+   "items_count": 241
   }
  },
  "skipped": {},
  "truncated": false,
- "items_count": 493,
+ "items_count": 498,
  "items": [
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1293",
+   "kind": "statutory_instrument",
+   "title": "The Employment Rights Act 2025 (Commencement No. 7) (Amendment) Regulations 2026",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1293"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "nisr/2026/220",
+   "kind": "statutory_instrument",
+   "title": "The Inquiry (Mother and Baby Institutions, Magdalene Laundries and Workhouses) and Redress Scheme Act (Northern Ireland) 2026 (Commencement) Order (Northern Ireland) 2026",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "url": "https://www.legislation.gov.uk/nisr/2026/220"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "nisr/2026/219",
+   "kind": "statutory_instrument",
+   "title": "The Medicines (Pharmacies) (Applications for Registration and Fees) (Amendment) Regulations (Northern Ireland) 2026",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "url": "https://www.legislation.gov.uk/nisr/2026/219"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/act/42",
+   "kind": "act",
+   "title": "Strategic Lawsuits Against Public Participation Act 2026 - Not yet available",
+   "date": null,
+   "first_seen": "2026-12-11",
+   "url": "https://www.irishstatutebook.ie/eli/2026/act/42/enacted/en/pdf"
+  },
   {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1314",
@@ -1455,6 +1491,15 @@
    "date": "2026-11-27",
    "first_seen": "2026-12-10",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014R0833-20261127"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02014D0512-20261127",
+   "kind": "consolidated_version",
+   "title": "Council Decision 2014/512/CFSP of 31 July 2014 concerning restrictive measures in view of Russia's actions destabilising the situation in Ukraine",
+   "date": "2026-11-27",
+   "first_seen": "2026-12-11",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014D0512-20261127"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -4578,7 +4623,7 @@
  "state": {
   "IE/Acts": {
    "seen": {
-    "eli/2026/act": "1-41",
+    "eli/2026/act": "1-42",
     "eli/2026/si": "1-638"
    }
   }
