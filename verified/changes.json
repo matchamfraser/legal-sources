@@ -13,7 +13,7 @@
   "modified": "This fork of legal-sources was modified by Fraser Matcham from 20 November 2026."
  },
  "schema_version": 1,
- "generated_at": "2026-12-14T06:34:01Z",
+ "generated_at": "2026-12-14T21:14:35Z",
  "window_days": 90,
  "sources": {
   "EU/ConsolidatedLegislation": {
@@ -37,8 +37,8 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-14T06:34:01Z",
-   "last_success": "2026-12-14T06:34:01Z",
+   "checked_at": "2026-12-14T21:14:35Z",
+   "last_success": "2026-12-14T21:14:35Z",
    "items_count": 158
   },
   "IE/Acts": {
@@ -60,8 +60,8 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-14T06:34:01Z",
-   "last_success": "2026-12-14T06:34:01Z",
+   "checked_at": "2026-12-14T21:14:35Z",
+   "last_success": "2026-12-14T21:14:35Z",
    "items_count": 111
   },
   "UK/LegislationGovUK": {
@@ -88,15 +88,78 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-14T06:34:01Z",
-   "last_success": "2026-12-14T06:34:01Z",
-   "items_count": 255
+   "checked_at": "2026-12-14T21:14:35Z",
+   "last_success": "2026-12-14T21:14:35Z",
+   "items_count": 264
   }
  },
  "skipped": {},
  "truncated": false,
- "items_count": 524,
+ "items_count": 533,
  "items": [
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1330",
+   "kind": "statutory_instrument",
+   "title": "The Carbon Border Adjustment Mechanism (Carbon Price Relief and Miscellaneous Amendments) Regulations 2026",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1330"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1329",
+   "kind": "statutory_instrument",
+   "title": "The Customs (Contravention of a Relevant Rule) (Maximum Penalty) (Amendment) Order 2026",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1329"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1328",
+   "kind": "statutory_instrument",
+   "title": "The Enterprise Act 2002 (Amendment of Section 58 Considerations) Order 2026",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1328"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1327",
+   "kind": "statutory_instrument",
+   "title": "The Civil Aviation (Environmental Protection) (Amendment) Regulations 2026",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1327"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1326",
+   "kind": "statutory_instrument",
+   "title": "The School Support Staff Negotiating Body (Prescribed Work and Persons) Regulations 2026",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1326"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1325",
+   "kind": "statutory_instrument",
+   "title": "The School Support Staff Negotiating Body (Prescribed Organisations) Regulations 2026",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1325"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1324",
+   "kind": "statutory_instrument",
+   "title": "The Electricity and Gas Appeals (Designation and Exclusion) (Amendment) Order 2026",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1324"
+  },
   {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1304",
@@ -105,6 +168,24 @@
    "date": "2026-12-14",
    "first_seen": "2026-12-14",
    "url": "https://www.legislation.gov.uk/uksi/2026/1304"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "ssi/2026/372",
+   "kind": "statutory_instrument",
+   "title": "The Regulation of Legal Services (Scotland) Act 2025 (Commencement No. 2 and Transitional Provisions) Amendment Regulations 2026",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "url": "https://www.legislation.gov.uk/ssi/2026/372"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "ssi/2026/371",
+   "kind": "statutory_instrument",
+   "title": "The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2026",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14",
+   "url": "https://www.legislation.gov.uk/ssi/2026/371"
   },
   {
    "source": "UK/LegislationGovUK",
