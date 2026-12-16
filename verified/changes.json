@@ -13,7 +13,7 @@
   "modified": "This fork of legal-sources was modified by Fraser Matcham from 20 November 2026."
  },
  "schema_version": 1,
- "generated_at": "2026-12-15T12:51:19Z",
+ "generated_at": "2026-12-16T00:33:18Z",
  "window_days": 90,
  "sources": {
   "EU/ConsolidatedLegislation": {
@@ -37,9 +37,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-15T12:51:19Z",
-   "last_success": "2026-12-15T12:51:19Z",
-   "items_count": 158
+   "checked_at": "2026-12-16T00:33:18Z",
+   "last_success": "2026-12-16T00:33:18Z",
+   "items_count": 160
   },
   "IE/Acts": {
    "name": "Irish Statute Database",
@@ -60,9 +60,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-15T12:51:19Z",
-   "last_success": "2026-12-15T12:51:19Z",
-   "items_count": 111
+   "checked_at": "2026-12-16T00:33:18Z",
+   "last_success": "2026-12-16T00:33:18Z",
+   "items_count": 117
   },
   "UK/LegislationGovUK": {
    "name": "UK Legislation",
@@ -88,15 +88,123 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-15T12:51:19Z",
-   "last_success": "2026-12-15T12:51:19Z",
-   "items_count": 270
+   "checked_at": "2026-12-16T00:33:18Z",
+   "last_success": "2026-12-16T00:33:18Z",
+   "items_count": 278
   }
  },
  "skipped": {},
  "truncated": false,
- "items_count": 539,
+ "items_count": 555,
  "items": [
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/660",
+   "kind": "statutory_instrument",
+   "title": "Irish Aviation Authority (Unmanned Aircraft Systems (Drones)) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-16",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/660/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/659",
+   "kind": "statutory_instrument",
+   "title": "Irish Aviation Authority (Nationality and Registration of Aircraft) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-16",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/659/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/658",
+   "kind": "statutory_instrument",
+   "title": "Irish Aviation Authority (Aerodromes) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-16",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/658/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/657",
+   "kind": "statutory_instrument",
+   "title": "Criminal Law, Civil Law and Defence (Miscellaneous Provisions) Act 2026 (Commencement) (No. 4) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-16",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/657/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/656",
+   "kind": "statutory_instrument",
+   "title": "Avian Influenza (Temporary Measures) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-16",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/656/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/655",
+   "kind": "statutory_instrument",
+   "title": "Waste Water Discharge (Authorisation) (Amendment) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-16",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/655/made/en/pdf"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02019R1021-20261216",
+   "kind": "consolidated_version",
+   "title": "Regulation (EU) 2019/1021 of the European Parliament and of the Council of 20 June 2019 on persistent organic pollutants (recast) (Text with EEA relevance)",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02019R1021-20261216"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02008R0429-20261216",
+   "kind": "consolidated_version",
+   "title": "Commission Regulation (EC) No 429/2008 of 25 April 2008 on detailed rules for the implementation of Regulation (EC) No 1831/2003 of the European Parliament and of the Council as regards the preparation and the presentation of applications and the assessment and the authorisation of feed additives (Text with EEA relevance)",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-16",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02008R0429-20261216"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1347",
+   "kind": "statutory_instrument",
+   "title": "The Crime and Policing Act 2026 (Commencement No. 7) Regulations 2026",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-16",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1347"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1344",
+   "kind": "statutory_instrument",
+   "title": "The Immigration (Control of Entry through Republic of Ireland) (Amendment) Order 2026",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-16",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1344"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1343",
+   "kind": "statutory_instrument",
+   "title": "The Corporation Tax (Treatment of Unrelieved Surplus Advance Corporation Tax) (Amendment) (No. 2) Regulations 2026",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-16",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1343"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1338",
+   "kind": "statutory_instrument",
+   "title": "The Government Resources and Accounts Act 2000 (Estimates and Accounts) (Amendment) Order 2026",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-16",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1338"
+  },
   {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1336",
@@ -117,12 +225,39 @@
   },
   {
    "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1334",
+   "kind": "statutory_instrument",
+   "title": "The Online Safety Act 2023 (Data Preservation Notices) Regulations 2026",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-16",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1334"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1333",
+   "kind": "statutory_instrument",
+   "title": "The Financial Services and Markets Act 2000 (Criteria for Determining the Systemic Importance of Third Country Central Counterparties) Regulations 2026",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-16",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1333"
+  },
+  {
+   "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1332",
    "kind": "statutory_instrument",
    "title": "The Trusts and Succession (Scotland) Act 2024 (Consequential Provisions and Modifications) (Pension Schemes) Order 2026",
    "date": "2026-12-15",
    "first_seen": "2026-12-15",
    "url": "https://www.legislation.gov.uk/uksi/2026/1332"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1331",
+   "kind": "statutory_instrument",
+   "title": "The Aviation Safety (Amendment) (No. 2) Regulations 2026",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-16",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1331"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -150,6 +285,15 @@
    "date": "2026-12-15",
    "first_seen": "2026-12-15",
    "url": "https://www.legislation.gov.uk/nisr/2026/224"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "wsi/2026/148",
+   "kind": "statutory_instrument",
+   "title": "The Education (Student Finance) (Miscellaneous Amendments) (No. 3) (Wales) Regulations 2026",
+   "date": "2026-12-15",
+   "first_seen": "2026-12-16",
+   "url": "https://www.legislation.gov.uk/wsi/2026/148"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -533,7 +677,7 @@
    "source": "IE/Acts",
    "id": "eli/2026/act/42",
    "kind": "act",
-   "title": "Strategic Lawsuits Against Public Participation Act 2026 - Not yet available",
+   "title": "Strategic Lawsuits Against Public Participation Act 2026 - HTML version not yet available",
    "date": null,
    "first_seen": "2026-12-11",
    "url": "https://www.irishstatutebook.ie/eli/2026/act/42/enacted/en/pdf"
@@ -1640,7 +1784,7 @@
    "source": "IE/Acts",
    "id": "eli/2026/act/40",
    "kind": "act",
-   "title": "Short-Term Letting and Tourism Act 2026 - Not yet available",
+   "title": "Short-Term Letting and Tourism Act 2026 - HTML version not yet available",
    "date": null,
    "first_seen": "2026-12-01",
    "url": "https://www.irishstatutebook.ie/eli/2026/act/40/enacted/en/pdf"
@@ -4993,7 +5137,7 @@
   "IE/Acts": {
    "seen": {
     "eli/2026/act": "1-42",
-    "eli/2026/si": "1-654"
+    "eli/2026/si": "1-660"
    }
   }
  }
