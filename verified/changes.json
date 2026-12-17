@@ -13,7 +13,7 @@
   "modified": "This fork of legal-sources was modified by Fraser Matcham from 20 November 2026."
  },
  "schema_version": 1,
- "generated_at": "2026-12-16T23:08:39Z",
+ "generated_at": "2026-12-17T11:05:37Z",
  "window_days": 90,
  "sources": {
   "EU/ConsolidatedLegislation": {
@@ -37,8 +37,8 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-16T23:08:39Z",
-   "last_success": "2026-12-16T23:08:39Z",
+   "checked_at": "2026-12-17T11:05:37Z",
+   "last_success": "2026-12-17T11:05:37Z",
    "items_count": 167
   },
   "IE/Acts": {
@@ -60,8 +60,8 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-16T23:08:39Z",
-   "last_success": "2026-12-16T23:08:39Z",
+   "checked_at": "2026-12-17T11:05:37Z",
+   "last_success": "2026-12-17T11:05:37Z",
    "items_count": 117
   },
   "UK/LegislationGovUK": {
@@ -88,15 +88,159 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-16T23:08:39Z",
-   "last_success": "2026-12-16T23:08:39Z",
-   "items_count": 299
+   "checked_at": "2026-12-17T11:05:37Z",
+   "last_success": "2026-12-17T11:05:37Z",
+   "items_count": 315
   }
  },
  "skipped": {},
  "truncated": false,
- "items_count": 583,
+ "items_count": 599,
  "items": [
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1367",
+   "kind": "statutory_instrument",
+   "title": "The Housing (Tenancy Deposit Schemes) Order 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1367"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1365",
+   "kind": "statutory_instrument",
+   "title": "The Digital Markets, Competition and Consumers Act 2024 (Commencement No. 4) Regulations 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1365"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1363",
+   "kind": "statutory_instrument",
+   "title": "The Designation of Rural Primary Schools (England) Order 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1363"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1350",
+   "kind": "statutory_instrument",
+   "title": "The Air Navigation (Restriction of Flying) (AFC Bournemouth) Regulations 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1350"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1349",
+   "kind": "statutory_instrument",
+   "title": "The Levelling-up and Regeneration Act 2023 (Commencement No. 13) and Planning and Infrastructure Act 2025 (Commencement No. 6) Regulations 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1349"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1346",
+   "kind": "statutory_instrument",
+   "title": "The Sentencing Act 2026 (Commencement No. 5) (Amendment) (No. 2) Regulations 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1346"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1345",
+   "kind": "statutory_instrument",
+   "title": "The Landlord and Tenant (Litigation Costs) (England) Regulations 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1345"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1342",
+   "kind": "statutory_instrument",
+   "title": "The North Somerset (Electoral Changes) Order 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1342"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1339",
+   "kind": "statutory_instrument",
+   "title": "The Dean Moor Solar Farm (Correction) Order 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1339"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "ssi/2026/379",
+   "kind": "statutory_instrument",
+   "title": "The A86 Trunk Road (Newtonmore) (Temporary Prohibition on Use of Road) Order 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/ssi/2026/379"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "nisr/2026/230",
+   "kind": "statutory_instrument",
+   "title": "The Justice (2011 Act) (Amendment of Schedule 4) Order (Northern Ireland) 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/nisr/2026/230"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "nisr/2026/229",
+   "kind": "statutory_instrument",
+   "title": "The Digital Waste Tracking Regulations (Northern Ireland) 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/nisr/2026/229"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "nisr/2026/228",
+   "kind": "statutory_instrument",
+   "title": "The Waste (Fees and Charges) (Amendment No.2) Regulations (Northern Ireland) 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/nisr/2026/228"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "nisr/2026/227",
+   "kind": "statutory_instrument",
+   "title": "The Misuse of Drugs (Designation) (Amendment) Order (Northern Ireland) 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/nisr/2026/227"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "nisr/2026/226",
+   "kind": "statutory_instrument",
+   "title": "The Misuse of Drugs (Amendment) Regulations (Northern Ireland) 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/nisr/2026/226"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "wsi/2026/150",
+   "kind": "statutory_instrument",
+   "title": "The Council Tax (Revaluation Year) (Amendment) (Wales) Order 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/wsi/2026/150"
+  },
   {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1360",
