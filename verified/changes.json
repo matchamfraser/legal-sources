@@ -13,7 +13,7 @@
   "modified": "This fork of legal-sources was modified by Fraser Matcham from 20 November 2026."
  },
  "schema_version": 1,
- "generated_at": "2026-12-17T11:05:37Z",
+ "generated_at": "2026-12-17T20:39:02Z",
  "window_days": 90,
  "sources": {
   "EU/ConsolidatedLegislation": {
@@ -37,8 +37,8 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-17T11:05:37Z",
-   "last_success": "2026-12-17T11:05:37Z",
+   "checked_at": "2026-12-17T20:39:02Z",
+   "last_success": "2026-12-17T20:39:02Z",
    "items_count": 167
   },
   "IE/Acts": {
@@ -60,9 +60,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-17T11:05:37Z",
-   "last_success": "2026-12-17T11:05:37Z",
-   "items_count": 117
+   "checked_at": "2026-12-17T20:39:02Z",
+   "last_success": "2026-12-17T20:39:02Z",
+   "items_count": 120
   },
   "UK/LegislationGovUK": {
    "name": "UK Legislation",
@@ -88,15 +88,60 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-17T11:05:37Z",
-   "last_success": "2026-12-17T11:05:37Z",
-   "items_count": 315
+   "checked_at": "2026-12-17T20:39:02Z",
+   "last_success": "2026-12-17T20:39:02Z",
+   "items_count": 326
   }
  },
  "skipped": {},
  "truncated": false,
- "items_count": 599,
+ "items_count": 613,
  "items": [
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1372",
+   "kind": "statutory_instrument",
+   "title": "The Securitisation (Amendment and Miscellaneous Provisions) Regulations 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1372"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1371",
+   "kind": "statutory_instrument",
+   "title": "The North-East Atlantic Fisheries Commission (Immunities and Privileges) Order 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1371"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1370",
+   "kind": "statutory_instrument",
+   "title": "The North Atlantic Salmon Conservation Organization (Immunities and Privileges) Order 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1370"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1369",
+   "kind": "statutory_instrument",
+   "title": "The Misuse of Drugs Act 1971 (Amendment) Order 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1369"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1368",
+   "kind": "statutory_instrument",
+   "title": "The Medicines (Pharmacies) (Responsible Pharmacist) Rules Order of Council 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1368"
+  },
   {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1367",
@@ -123,6 +168,15 @@
    "date": "2026-12-17",
    "first_seen": "2026-12-17",
    "url": "https://www.legislation.gov.uk/uksi/2026/1363"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1361",
+   "kind": "statutory_instrument",
+   "title": "The Education (Information About Individual Pupils) (England) (Amendment) (No. 2) Regulations 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1361"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -180,12 +234,57 @@
   },
   {
    "source": "UK/LegislationGovUK",
+   "id": "ssi/2026/386",
+   "kind": "statutory_instrument",
+   "title": "The A85 Trunk Road (Comrie) (Temporary Prohibition on Use of Road) Order 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/ssi/2026/386"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "ssi/2026/381",
+   "kind": "statutory_instrument",
+   "title": "The A85 Trunk Road (Crieff) (Temporary Prohibition on Waiting, Loading and Unloading) (No. 2) Order 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/ssi/2026/381"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "ssi/2026/380",
+   "kind": "statutory_instrument",
+   "title": "The A9 Trunk Road (Brora) (Temporary Prohibition on Use of Road) (No. 2) Order 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/ssi/2026/380"
+  },
+  {
+   "source": "UK/LegislationGovUK",
    "id": "ssi/2026/379",
    "kind": "statutory_instrument",
    "title": "The A86 Trunk Road (Newtonmore) (Temporary Prohibition on Use of Road) Order 2026",
    "date": "2026-12-17",
    "first_seen": "2026-12-17",
    "url": "https://www.legislation.gov.uk/ssi/2026/379"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "ssi/2026/377",
+   "kind": "statutory_instrument",
+   "title": "The Victims and Witnesses (Registered Medical Practitioners) (Scotland) Order 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/ssi/2026/377"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "ssi/2026/373",
+   "kind": "statutory_instrument",
+   "title": "The Care Reform (Scotland) Act 2025 (Commencement No. 2) Regulations 2026",
+   "date": "2026-12-17",
+   "first_seen": "2026-12-17",
+   "url": "https://www.legislation.gov.uk/ssi/2026/373"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -240,6 +339,33 @@
    "date": "2026-12-17",
    "first_seen": "2026-12-17",
    "url": "https://www.legislation.gov.uk/wsi/2026/150"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/668",
+   "kind": "statutory_instrument",
+   "title": "Appointment of Special Adviser (Minister of State at the Department of Finance) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-17",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/668/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/act/44",
+   "kind": "act",
+   "title": "Health Insurance (Amendment) Act 2026 - Not yet available",
+   "date": null,
+   "first_seen": "2026-12-17",
+   "url": "https://www.irishstatutebook.ie/eli/2026/act/44/enacted/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/act/43",
+   "kind": "act",
+   "title": "Dublin Transport Authority (Amendment) Act 2026 - Not yet available",
+   "date": null,
+   "first_seen": "2026-12-17",
+   "url": "https://www.irishstatutebook.ie/eli/2026/act/43/enacted/en/pdf"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -1010,10 +1136,10 @@
    "source": "IE/Acts",
    "id": "eli/2026/act/42",
    "kind": "act",
-   "title": "Strategic Lawsuits Against Public Participation Act 2026 - HTML version not yet available",
+   "title": "Strategic Lawsuits Against Public Participation Act 2026",
    "date": null,
    "first_seen": "2026-12-11",
-   "url": "https://www.irishstatutebook.ie/eli/2026/act/42/enacted/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/act/42/enacted/en/html"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -1319,16 +1445,16 @@
    "title": "Planning and Development (Short Term Letting – Planning and Development Act 2000) Regulations 2026",
    "date": null,
    "first_seen": "2026-12-09",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/72/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/72/made/en/html"
   },
   {
    "source": "IE/Acts",
    "id": "eli/2026/act/41",
    "kind": "act",
-   "title": "Broadcasting (Amendment) Act 2026 - HTML version not yet available",
+   "title": "Broadcasting (Amendment) Act 2026",
    "date": null,
    "first_seen": "2026-12-09",
-   "url": "https://www.irishstatutebook.ie/eli/2026/act/41/enacted/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/act/41/enacted/en/html"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -1589,7 +1715,7 @@
    "title": "Local Government Act 2001 (Section 142) (Security Allowance for Local Authority Members) (Amendment) Regulations 2026",
    "date": null,
    "first_seen": "2026-12-04",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/637/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/637/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1598,7 +1724,7 @@
    "title": "Statistics (Gender Balance in Business Survey) Order 2026",
    "date": null,
    "first_seen": "2026-12-04",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/636/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/636/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1607,7 +1733,7 @@
    "title": "Short-Term Letting and Tourism Act 2026 (Commencement) Order 2026",
    "date": null,
    "first_seen": "2026-12-04",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/635/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/635/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1616,7 +1742,7 @@
    "title": "Housing and Residential Tenancies (Miscellaneous Provisions) Act 2026 (Commencement) (No. 4) Order 2026",
    "date": null,
    "first_seen": "2026-12-04",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/634/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/634/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1625,7 +1751,7 @@
    "title": "European Union (Restrictive Measures concerning Ukraine) (No. 17) Regulations 2026",
    "date": null,
    "first_seen": "2026-12-04",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/633/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/633/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1634,7 +1760,7 @@
    "title": "Appointment of Special Adviser (Minister of State at the Department of Transport) Order 2026",
    "date": null,
    "first_seen": "2026-12-04",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/632/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/632/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1643,7 +1769,7 @@
    "title": "Guardianship of Infants and Child Care (Amendment) Act 2026 (Commencement) Order 2026",
    "date": null,
    "first_seen": "2026-12-04",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/631/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/631/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1652,7 +1778,7 @@
    "title": "Tourist Traffic (Short-Term Letting Prescribed Fees) Regulations 2026",
    "date": null,
    "first_seen": "2026-12-04",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/630/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/630/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1661,7 +1787,7 @@
    "title": "District Court (Civil Restraining Orders) Rules 2026",
    "date": null,
    "first_seen": "2026-12-04",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/629/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/629/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1670,7 +1796,7 @@
    "title": "Health Act 1970 (Section 67E) (Prescription of Age Ranges for Contraceptive Services Without Charge) Regulations 2026",
    "date": null,
    "first_seen": "2026-12-04",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/628/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/628/made/en/html"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -1886,7 +2012,7 @@
    "title": "Social Welfare (Temporary Provisions) Regulations 2026",
    "date": null,
    "first_seen": "2026-12-01",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/627/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/627/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -2117,10 +2243,10 @@
    "source": "IE/Acts",
    "id": "eli/2026/act/40",
    "kind": "act",
-   "title": "Short-Term Letting and Tourism Act 2026 - HTML version not yet available",
+   "title": "Short-Term Letting and Tourism Act 2026",
    "date": null,
    "first_seen": "2026-12-01",
-   "url": "https://www.irishstatutebook.ie/eli/2026/act/40/enacted/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/act/40/enacted/en/html"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -2360,10 +2486,10 @@
    "source": "IE/Acts",
    "id": "eli/2026/act/39",
    "kind": "act",
-   "title": "Media Regulation Act 2026 - HTML version not yet available",
+   "title": "Media Regulation Act 2026",
    "date": null,
    "first_seen": "2026-11-27",
-   "url": "https://www.irishstatutebook.ie/eli/2026/act/39/enacted/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/act/39/enacted/en/html"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -5532,8 +5658,8 @@
  "state": {
   "IE/Acts": {
    "seen": {
-    "eli/2026/act": "1-42",
-    "eli/2026/si": "1-660"
+    "eli/2026/act": "1-44",
+    "eli/2026/si": "1-660,668"
    }
   }
  }
