@@ -13,7 +13,7 @@
   "modified": "This fork of legal-sources was modified by Fraser Matcham from 20 November 2026."
  },
  "schema_version": 1,
- "generated_at": "2026-12-18T10:40:28Z",
+ "generated_at": "2026-12-18T20:38:54Z",
  "window_days": 90,
  "sources": {
   "EU/ConsolidatedLegislation": {
@@ -37,8 +37,8 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-18T10:40:28Z",
-   "last_success": "2026-12-18T10:40:28Z",
+   "checked_at": "2026-12-18T20:38:54Z",
+   "last_success": "2026-12-18T20:38:54Z",
    "items_count": 163
   },
   "IE/Acts": {
@@ -60,9 +60,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-18T10:40:28Z",
-   "last_success": "2026-12-18T10:40:28Z",
-   "items_count": 120
+   "checked_at": "2026-12-18T20:38:54Z",
+   "last_success": "2026-12-18T20:38:54Z",
+   "items_count": 125
   },
   "UK/LegislationGovUK": {
    "name": "UK Legislation",
@@ -88,14 +88,14 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-18T10:40:28Z",
-   "last_success": "2026-12-18T10:40:28Z",
-   "items_count": 334
+   "checked_at": "2026-12-18T20:38:54Z",
+   "last_success": "2026-12-18T20:38:54Z",
+   "items_count": 335
   }
  },
  "skipped": {},
  "truncated": false,
- "items_count": 617,
+ "items_count": 623,
  "items": [
   {
    "source": "UK/LegislationGovUK",
@@ -162,12 +162,66 @@
   },
   {
    "source": "UK/LegislationGovUK",
+   "id": "wsi/2026/152",
+   "kind": "statutory_instrument",
+   "title": "The Regulated Services (Providers of Restricted Children’s Services) (Transitional Restrictions) (Wales) Regulations 2026",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-18",
+   "url": "https://www.legislation.gov.uk/wsi/2026/152"
+  },
+  {
+   "source": "UK/LegislationGovUK",
    "id": "wsi/2026/151",
    "kind": "statutory_instrument",
    "title": "The Social Care Negotiating Body for Wales (Establishment) Regulations 2026",
    "date": "2026-12-18",
    "first_seen": "2026-12-18",
    "url": "https://www.legislation.gov.uk/wsi/2026/151"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/665",
+   "kind": "statutory_instrument",
+   "title": "Policing, Security and Community Safety Act 2024 (Pensions) (Amendment) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-18",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/665/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/664",
+   "kind": "statutory_instrument",
+   "title": "Registered European Lawyers Qualifying Certificate (Application Fee) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-18",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/664/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/663",
+   "kind": "statutory_instrument",
+   "title": "Solicitors Practising Certificate (Application Fee) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-18",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/663/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/662",
+   "kind": "statutory_instrument",
+   "title": "Regulation of Retail Pharmacy Businesses (Amendment) (No. 2) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-18",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/662/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/661",
+   "kind": "statutory_instrument",
+   "title": "Medicinal Products (Prescription and Control of Supply) (Amendment) (No. 4) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-18",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/661/made/en/pdf"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -1094,7 +1148,7 @@
    "title": "Student Grant (Amendment) (No. 2) Scheme 2026",
    "date": null,
    "first_seen": "2026-12-11",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/651/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/651/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1103,7 +1157,7 @@
    "title": "Student Grant (Amendment) Scheme 2026",
    "date": null,
    "first_seen": "2026-12-11",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/650/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/650/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1112,7 +1166,7 @@
    "title": "University of Galway, Ollscoil na Gaillimhe Model Superannuation Scheme 2026",
    "date": null,
    "first_seen": "2026-12-11",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/649/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/649/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1121,7 +1175,7 @@
    "title": "European Union (Restrictive Measures Against Serious Human Rights Violations and Abuses) (No. 5) Regulations 2026",
    "date": null,
    "first_seen": "2026-12-11",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/648/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/648/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1130,7 +1184,7 @@
    "title": "Rules of the Superior Courts (Order 85) 2026",
    "date": null,
    "first_seen": "2026-12-11",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/647/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/647/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1139,7 +1193,7 @@
    "title": "Rules of the Superior Courts (Order 85) 2026",
    "date": null,
    "first_seen": "2026-12-11",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/646/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/646/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1148,7 +1202,7 @@
    "title": "European Union (Liability for Defective Products) Regulations 2026",
    "date": null,
    "first_seen": "2026-12-11",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/645/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/645/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1157,7 +1211,7 @@
    "title": "Horse and Greyhound Racing Fund Regulations 2026",
    "date": null,
    "first_seen": "2026-12-11",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/644/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/644/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1166,7 +1220,7 @@
    "title": "Electricity Regulation Act 1999 (Petroleum Safety) Levy Order 2026",
    "date": null,
    "first_seen": "2026-12-11",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/643/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/643/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1175,7 +1229,7 @@
    "title": "Electricity Regulation Act, 1999 (LPG Safety Licence) Levy Order, 2026",
    "date": null,
    "first_seen": "2026-12-11",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/642/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/642/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1184,7 +1238,7 @@
    "title": "Electricity Regulation Act 1999 (Gas) Levy Order 2026",
    "date": null,
    "first_seen": "2026-12-11",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/641/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/641/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1193,7 +1247,7 @@
    "title": "Electricity Regulation Act 1999 (Electricity) Levy Order 2026",
    "date": null,
    "first_seen": "2026-12-11",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/640/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/640/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1202,7 +1256,7 @@
    "title": "Electricity Regulation Act, 1999) (Water) Levy Order, 2026",
    "date": null,
    "first_seen": "2026-12-11",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/639/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/639/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1508,7 +1562,7 @@
    "title": "Circular Economy and Miscellaneous Provisions Act 2022 (Section 15) (Commencement) Order 2026",
    "date": null,
    "first_seen": "2026-12-09",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/638/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/638/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -2921,7 +2975,7 @@
    "title": "National Archives Act 1986 (Section 8(1A)) (Transfer of Departmental Records) (No. 3) Order 2026",
    "date": null,
    "first_seen": "2026-11-24",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/590/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/590/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -5695,7 +5749,7 @@
   "IE/Acts": {
    "seen": {
     "eli/2026/act": "1-44",
-    "eli/2026/si": "1-660,668"
+    "eli/2026/si": "1-665,668"
    }
   }
  }
