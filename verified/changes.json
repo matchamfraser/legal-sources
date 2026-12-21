@@ -13,7 +13,7 @@
   "modified": "This fork of legal-sources was modified by Fraser Matcham from 20 November 2026."
  },
  "schema_version": 1,
- "generated_at": "2026-12-20T20:11:44Z",
+ "generated_at": "2026-12-21T12:01:49Z",
  "window_days": 90,
  "sources": {
   "EU/ConsolidatedLegislation": {
@@ -37,9 +37,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-20T20:11:44Z",
-   "last_success": "2026-12-20T20:11:44Z",
-   "items_count": 162
+   "checked_at": "2026-12-21T12:01:49Z",
+   "last_success": "2026-12-21T12:01:49Z",
+   "items_count": 161
   },
   "IE/Acts": {
    "name": "Irish Statute Database",
@@ -60,8 +60,8 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-20T20:11:44Z",
-   "last_success": "2026-12-20T20:11:44Z",
+   "checked_at": "2026-12-21T12:01:49Z",
+   "last_success": "2026-12-21T12:01:49Z",
    "items_count": 125
   },
   "UK/LegislationGovUK": {
@@ -88,15 +88,24 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-20T20:11:44Z",
-   "last_success": "2026-12-20T20:11:44Z",
-   "items_count": 335
+   "checked_at": "2026-12-21T12:01:49Z",
+   "last_success": "2026-12-21T12:01:49Z",
+   "items_count": 336
   }
  },
  "skipped": {},
  "truncated": false,
  "items_count": 622,
  "items": [
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1366",
+   "kind": "statutory_instrument",
+   "title": "The Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) (Amendment) Order 2026",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-21",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1366"
+  },
   {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1373",
@@ -185,7 +194,7 @@
    "title": "Policing, Security and Community Safety Act 2024 (Pensions) (Amendment) Regulations 2026",
    "date": null,
    "first_seen": "2026-12-18",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/665/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/665/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -194,7 +203,7 @@
    "title": "Registered European Lawyers Qualifying Certificate (Application Fee) Regulations 2026",
    "date": null,
    "first_seen": "2026-12-18",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/664/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/664/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -203,7 +212,7 @@
    "title": "Solicitors Practising Certificate (Application Fee) Regulations 2026",
    "date": null,
    "first_seen": "2026-12-18",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/663/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/663/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -212,7 +221,7 @@
    "title": "Regulation of Retail Pharmacy Businesses (Amendment) (No. 2) Regulations 2026",
    "date": null,
    "first_seen": "2026-12-18",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/662/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/662/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -221,7 +230,7 @@
    "title": "Medicinal Products (Prescription and Control of Supply) (Amendment) (No. 4) Regulations 2026",
    "date": null,
    "first_seen": "2026-12-18",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/661/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/661/made/en/html"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -689,7 +698,7 @@
    "title": "Irish Aviation Authority (Unmanned Aircraft Systems (Drones)) Order 2026",
    "date": null,
    "first_seen": "2026-12-16",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/660/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/660/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -698,7 +707,7 @@
    "title": "Irish Aviation Authority (Nationality and Registration of Aircraft) Order 2026",
    "date": null,
    "first_seen": "2026-12-16",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/659/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/659/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -707,7 +716,7 @@
    "title": "Irish Aviation Authority (Aerodromes) Order 2026",
    "date": null,
    "first_seen": "2026-12-16",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/658/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/658/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -716,7 +725,7 @@
    "title": "Criminal Law, Civil Law and Defence (Miscellaneous Provisions) Act 2026 (Commencement) (No. 4) Order 2026",
    "date": null,
    "first_seen": "2026-12-16",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/657/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/657/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -725,7 +734,7 @@
    "title": "Avian Influenza (Temporary Measures) Regulations 2026",
    "date": null,
    "first_seen": "2026-12-16",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/656/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/656/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -734,7 +743,7 @@
    "title": "Waste Water Discharge (Authorisation) (Amendment) Regulations 2026",
    "date": null,
    "first_seen": "2026-12-16",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/655/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/655/made/en/html"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -1121,7 +1130,7 @@
    "title": "Tailte Éireann (Land Registry (Registration of Certain Charges)) (Fees) Order 2026",
    "date": null,
    "first_seen": "2026-12-11",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/654/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/654/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1130,7 +1139,7 @@
    "title": "Statistics (Import Prices Survey) Order 2026",
    "date": null,
    "first_seen": "2026-12-11",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/653/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/653/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -1139,7 +1148,7 @@
    "title": "Statistics (Structure of Earnings Survey) Order 2026",
    "date": null,
    "first_seen": "2026-12-11",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/652/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/652/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -5725,15 +5734,6 @@
    "date": "2026-09-22",
    "first_seen": "2026-11-20",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02022R0191-20260922"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02021R0821-20260921",
-   "kind": "consolidated_version",
-   "title": "Regulation (EU) 2021/821 of the European Parliament and of the Council of 20 May 2021 setting up a Union regime for the control of exports, brokering, technical assistance, transit and transfer of dual-use items (recast)",
-   "date": "2026-09-21",
-   "first_seen": "2026-11-20",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02021R0821-20260921"
   }
  ],
  "state": {
