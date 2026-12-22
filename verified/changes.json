@@ -13,7 +13,7 @@
   "modified": "This fork of legal-sources was modified by Fraser Matcham from 20 November 2026."
  },
  "schema_version": 1,
- "generated_at": "2026-12-22T11:50:01Z",
+ "generated_at": "2026-12-22T21:35:07Z",
  "window_days": 90,
  "sources": {
   "EU/ConsolidatedLegislation": {
@@ -37,9 +37,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-22T11:50:01Z",
-   "last_success": "2026-12-22T11:50:01Z",
-   "items_count": 155
+   "checked_at": "2026-12-22T21:35:07Z",
+   "last_success": "2026-12-22T21:35:07Z",
+   "items_count": 161
   },
   "IE/Acts": {
    "name": "Irish Statute Database",
@@ -60,9 +60,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-22T11:50:01Z",
-   "last_success": "2026-12-22T11:50:01Z",
-   "items_count": 125
+   "checked_at": "2026-12-22T21:35:07Z",
+   "last_success": "2026-12-22T21:35:07Z",
+   "items_count": 158
   },
   "UK/LegislationGovUK": {
    "name": "UK Legislation",
@@ -88,14 +88,14 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-22T11:50:01Z",
-   "last_success": "2026-12-22T11:50:01Z",
+   "checked_at": "2026-12-22T21:35:07Z",
+   "last_success": "2026-12-22T21:35:07Z",
    "items_count": 340
   }
  },
  "skipped": {},
  "truncated": false,
- "items_count": 620,
+ "items_count": 659,
  "items": [
   {
    "source": "UK/LegislationGovUK",
@@ -114,6 +114,303 @@
    "date": "2026-12-22",
    "first_seen": "2026-12-22",
    "url": "https://www.legislation.gov.uk/uksi/2026/1374"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/697",
+   "kind": "statutory_instrument",
+   "title": "European Union (Reception Conditions) (Labour Market Access) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/697/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/696",
+   "kind": "statutory_instrument",
+   "title": "Finance Act 2025 (Section 46(1)) (Commencement) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/696/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/695",
+   "kind": "statutory_instrument",
+   "title": "European Union (Restrictive Measures against Cyber-attacks threatening the Union or its Member States) (No.5) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/695/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/694",
+   "kind": "statutory_instrument",
+   "title": "European Union (Restrictive Measures concerning Russia) (No. 11) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/694/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/693",
+   "kind": "statutory_instrument",
+   "title": "European Union (Restrictive Measures concerning Ukraine) (No. 18) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/693/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/692",
+   "kind": "statutory_instrument",
+   "title": "European Union (Renewable Transport Fuel Obligation) (No. 2) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/692/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/691",
+   "kind": "statutory_instrument",
+   "title": "Immigration Act 2004 (Visas) (Amendment) (No.4) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/691/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/690",
+   "kind": "statutory_instrument",
+   "title": "Road Traffic (Licensing of Drivers) (Certificate of Competency Fees) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/690/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/689",
+   "kind": "statutory_instrument",
+   "title": "Road Traffic (National Car Test) (Fees) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/689/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/688",
+   "kind": "statutory_instrument",
+   "title": "European Union (Vehicle Drivers Certificate of Professional Competence) (Initial Test Fees) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/688/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/687",
+   "kind": "statutory_instrument",
+   "title": "Strategic Lawsuits Against Public Participation Act 2026 (Commencement) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/687/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/686",
+   "kind": "statutory_instrument",
+   "title": "Broadcasting Act 2009 (Section 21) Levy Order 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/686/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/685",
+   "kind": "statutory_instrument",
+   "title": "Wireless Telegraphy (Private Mobile Radio and Programme Making and Special Events Licences) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/685/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/684",
+   "kind": "statutory_instrument",
+   "title": "Wireless Telegraphy (Wireless Broadband Low Medium Power Licence) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/684/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/683",
+   "kind": "statutory_instrument",
+   "title": "Remediation of Dwellings Damaged by the Use of Defective Concrete Blocks (Grant Rates for the Designated Parts of the Administrative Area of Meath County Council and for the Administrative Area of Carlow County Council) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/683/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/682",
+   "kind": "statutory_instrument",
+   "title": "Nurses and Midwives Act 2011 (Commencement) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/682/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/681",
+   "kind": "statutory_instrument",
+   "title": "Pharmaceutical Society of Ireland (Education and Training required to prescribe medicinal products in accordance with the Contraception Prescribing Service) Rules 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/681/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/680",
+   "kind": "statutory_instrument",
+   "title": "Media Regulation Act 2026 (Part 2) (Appointed Day) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/680/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/679",
+   "kind": "statutory_instrument",
+   "title": "Media Regulation Act 2026 (Commencement) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/679/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/678",
+   "kind": "statutory_instrument",
+   "title": "Broadcasting (Amendment) Act 2026 (Commencement) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/678/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/677",
+   "kind": "statutory_instrument",
+   "title": "Criminal Justice (Mutual Assistance) Act 2008 (Designation of States in Accordance with the United Nations Convention against Illicit Traffic in Narcotic Drugs and Psychotropic Substances) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/677/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/676",
+   "kind": "statutory_instrument",
+   "title": "Criminal Justice (Mutual Assistance) Act 2008 (Designation of States in Accordance with the United Nations Convention Against Transnational Organised Crime) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/676/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/675",
+   "kind": "statutory_instrument",
+   "title": "Criminal Justice (Mutual Assistance) Act 2008 (Designation of States in Accordance with the United Nations Convention Against Corruption) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/675/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/674",
+   "kind": "statutory_instrument",
+   "title": "Criminal Justice (Mutual Assistance) Act 2008 (Designation of United Kingdom) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/674/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/673",
+   "kind": "statutory_instrument",
+   "title": "Criminal Justice (Mutual Assistance) Act 2008 (Designation of the United States of America) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/673/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/672",
+   "kind": "statutory_instrument",
+   "title": "Criminal Justice (Mutual Assistance) Act 2008 (Designation of States in Accordance with the Second Additional Protocol to the European Convention on Mutual Assistance in Criminal Matters) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/672/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/671",
+   "kind": "statutory_instrument",
+   "title": "Criminal Justice (Mutual Assistance) Act 2008 (Designation of States in Accordance with the European Convention on Mutual Assistance in Criminal Matters and the Additional Protocol) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/671/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/670",
+   "kind": "statutory_instrument",
+   "title": "Criminal Justice (Mutual Assistance) Act 2008 (Designation of States in Accordance with the Protocol to the Convention for the Protection of Cultural Property in the Event of Armed Conflict) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/670/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/669",
+   "kind": "statutory_instrument",
+   "title": "European Union (Restrictive Measures concerning the Democratic Republic of the Congo) (No. 4) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/669/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/667",
+   "kind": "statutory_instrument",
+   "title": "Bretton Woods Agreements (Amendment) Act 2022 (Section 6) (No. 2) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/667/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/666",
+   "kind": "statutory_instrument",
+   "title": "Personal Insolvency Act 2012 (Prescribed Fees) (Amendment) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/666/made/en/html"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/act/46",
+   "kind": "act",
+   "title": "Finance (No. 2) Act 2026 - Not yet available",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/act/46/enacted/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/act/45",
+   "kind": "act",
+   "title": "Appropriation Act 2026 - Not yet available",
+   "date": null,
+   "first_seen": "2026-12-22",
+   "url": "https://www.irishstatutebook.ie/eli/2026/act/45/enacted/en/pdf"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -141,6 +438,15 @@
    "date": "2026-12-21",
    "first_seen": "2026-12-21",
    "url": "https://www.legislation.gov.uk/uksi/2026/1366"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02021R0404-20261221",
+   "kind": "consolidated_version",
+   "title": "Commission Implementing Regulation (EU) 2021/404 of 24 March 2021 laying down the lists of third countries, territories or zones thereof from which the entry into the Union of animals, germinal products and products of animal origin is permitted in accordance with Regulation (EU) 2016/429 of the European Parliament and of the Council (Text with EEA relevance)",
+   "date": "2026-12-21",
+   "first_seen": "2026-12-22",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02021R0404-20261221"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -518,7 +824,7 @@
    "title": "Appointment of Special Adviser (Minister of State at the Department of Finance) Order 2026",
    "date": null,
    "first_seen": "2026-12-17",
-   "url": "https://www.irishstatutebook.ie/eli/2026/si/668/made/en/pdf"
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/668/made/en/html"
   },
   {
    "source": "IE/Acts",
@@ -2040,6 +2346,15 @@
    "date": "2026-12-03",
    "first_seen": "2026-12-03",
    "url": "https://www.legislation.gov.uk/nisr/2026/209"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02012R0965-20261203",
+   "kind": "consolidated_version",
+   "title": "Commission Regulation (EU) No 965/2012 of 5 October 2012 laying down technical requirements and administrative procedures related to air operations pursuant to Regulation (EC) No 216/2008 of the European Parliament and of the Council",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-22",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02012R0965-20261203"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -3621,6 +3936,15 @@
    "seeded": true
   },
   {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02012D0119-20261120",
+   "kind": "consolidated_version",
+   "title": "Commission Implementing Decision of 10 February 2012 laying down rules concerning guidance on the collection of data and on the drawing up of BAT reference documents and on their quality assurance referred to in Directive 2010/75/EU of the European Parliament and of the Council on industrial emissions (notified under document C(2012) 613) (Text with EEA relevance) (2012/119/EU)",
+   "date": "2026-11-20",
+   "first_seen": "2026-12-22",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02012D0119-20261120"
+  },
+  {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1218",
    "kind": "statutory_instrument",
@@ -3844,6 +4168,15 @@
    "date": "2026-11-18",
    "first_seen": "2026-11-21",
    "url": "https://www.legislation.gov.uk/nisr/2026/190"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02011R0010-20261118",
+   "kind": "consolidated_version",
+   "title": "Commission Regulation (EU) No 10/2011 of 14 January 2011 on plastic materials and articles intended to come into contact with food (Text with EEA relevance)",
+   "date": "2026-11-18",
+   "first_seen": "2026-12-22",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011R0010-20261118"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -4240,6 +4573,15 @@
    "date": "2026-11-12",
    "first_seen": "2026-11-21",
    "url": "https://www.legislation.gov.uk/ssi/2026/334"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02015R1998-20261112",
+   "kind": "consolidated_version",
+   "title": "Commission Implementing Regulation (EU) 2015/1998 of 5 November 2015 laying down detailed measures for the implementation of the common basic standards on aviation security (Text with EEA relevance)",
+   "date": "2026-11-12",
+   "first_seen": "2026-12-22",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02015R1998-20261112"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -4699,6 +5041,15 @@
    "date": "2026-11-05",
    "first_seen": "2026-11-20",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02002R0881-20261105"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02018D0485-20261104",
+   "kind": "consolidated_version",
+   "title": "Council Implementing Decision (EU) 2018/485 of 19 March 2018 authorising Denmark to apply a special measure derogating from Article 75 of Directive 2006/112/EC on the common system of value added tax",
+   "date": "2026-11-04",
+   "first_seen": "2026-12-22",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02018D0485-20261104"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -5721,8 +6072,8 @@
  "state": {
   "IE/Acts": {
    "seen": {
-    "eli/2026/act": "1-44",
-    "eli/2026/si": "1-665,668"
+    "eli/2026/act": "1-46",
+    "eli/2026/si": "1-697"
    }
   }
  }
