@@ -13,7 +13,7 @@
   "modified": "This fork of legal-sources was modified by Fraser Matcham from 20 November 2026."
  },
  "schema_version": 1,
- "generated_at": "2026-12-23T11:39:52Z",
+ "generated_at": "2026-12-23T21:24:36Z",
  "window_days": 90,
  "sources": {
   "EU/ConsolidatedLegislation": {
@@ -37,9 +37,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-23T11:39:52Z",
-   "last_success": "2026-12-23T11:39:52Z",
-   "items_count": 162
+   "checked_at": "2026-12-23T21:24:36Z",
+   "last_success": "2026-12-23T21:24:36Z",
+   "items_count": 143
   },
   "IE/Acts": {
    "name": "Irish Statute Database",
@@ -60,9 +60,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-23T11:39:52Z",
-   "last_success": "2026-12-23T11:39:52Z",
-   "items_count": 158
+   "checked_at": "2026-12-23T21:24:36Z",
+   "last_success": "2026-12-23T21:24:36Z",
+   "items_count": 180
   },
   "UK/LegislationGovUK": {
    "name": "UK Legislation",
@@ -88,15 +88,33 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-23T11:39:52Z",
-   "last_success": "2026-12-23T11:39:52Z",
-   "items_count": 344
+   "checked_at": "2026-12-23T21:24:36Z",
+   "last_success": "2026-12-23T21:24:36Z",
+   "items_count": 346
   }
  },
  "skipped": {},
  "truncated": false,
- "items_count": 664,
+ "items_count": 669,
  "items": [
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1380",
+   "kind": "statutory_instrument",
+   "title": "The Mid Yorkshire Hospitals National Health Service Trust (Establishment) and the Pinderfields and Pontefract Hospitals National Health Service Trust and the Dewsbury Health Care National Health Service Trust (Dissolution) (Amendment) Order 2026",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-23",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1380"
+  },
+  {
+   "source": "UK/LegislationGovUK",
+   "id": "uksi/2026/1379",
+   "kind": "statutory_instrument",
+   "title": "The Customs Tariff (Preferential Trade Arrangements) (Amendment) Regulations 2026",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-23",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1379"
+  },
   {
    "source": "UK/LegislationGovUK",
    "id": "ssi/2026/390",
@@ -132,6 +150,204 @@
    "date": "2026-12-23",
    "first_seen": "2026-12-23",
    "url": "https://www.legislation.gov.uk/ssi/2026/387"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/716",
+   "kind": "statutory_instrument",
+   "title": "Remediation of Dwellings Damaged by the Use of Defective Concrete Blocks (Review of Approved Remediation Option) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/716/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/715",
+   "kind": "statutory_instrument",
+   "title": "Criminal Justice (Terrorist Offences) Act 2005 (Section 42) (Restrictive Measures concerning Certain Persons and Entities Associated with the ISIL (Da’esh) and Al-Qaida Organisations) (No. 11) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/715/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/714",
+   "kind": "statutory_instrument",
+   "title": "European Union (Restrictive Measures concerning Guatemala) (No. 2) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/714/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/713",
+   "kind": "statutory_instrument",
+   "title": "European Union (Restrictive Measures concerning Russia) (No. 12) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/713/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/712",
+   "kind": "statutory_instrument",
+   "title": "European Union (Restrictive Measures concerning Ukraine) (No. 19) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/712/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/711",
+   "kind": "statutory_instrument",
+   "title": "European Union (Restrictive Measures concerning Belarus) (No. 5) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/711/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/710",
+   "kind": "statutory_instrument",
+   "title": "Income Tax (Employments) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/710/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/709",
+   "kind": "statutory_instrument",
+   "title": "European Union (European Green Bonds Standards and Disclosures) (Amendment) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/709/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/708",
+   "kind": "statutory_instrument",
+   "title": "European Union (Consumer Mortgage Credit Agreements) (Amendment) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/708/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/707",
+   "kind": "statutory_instrument",
+   "title": "European Union (Consumer Credit Agreements) (Amendment) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/707/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/706",
+   "kind": "statutory_instrument",
+   "title": "Remediation of Dwellings Damaged by the Use of Defective Concrete Blocks (Amendment) Act 2025 (Commencement) (No. 4) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/706/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/705",
+   "kind": "statutory_instrument",
+   "title": "Building Control (Amendment) (No. 2) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/705/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/704",
+   "kind": "statutory_instrument",
+   "title": "Health Products Regulatory Authority (Fees) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/704/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/703",
+   "kind": "statutory_instrument",
+   "title": "European Communities (Birds and Natural Habitats) (Amendment) (No. 2) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/703/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/702",
+   "kind": "statutory_instrument",
+   "title": "Unscripted Production (Amendment) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/702/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/701",
+   "kind": "statutory_instrument",
+   "title": "Digital Games (Post-release Extension of an Interim Certificate) (Amendment) Regulations 2026",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/701/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/700",
+   "kind": "statutory_instrument",
+   "title": "Public Health (Tobacco Products and Nicotine Inhaling Products) (Amendment) Act 2026 (Commencement) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/700/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/699",
+   "kind": "statutory_instrument",
+   "title": "Extradition (Optional Protocol to the Convention on the Rights of the Child on the sale of children, child prostitution and child pornography) Order 2026",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/699/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/si/698",
+   "kind": "statutory_instrument",
+   "title": "Criminal Justice (Mutual Assistance) Act 2008 (Designation of States in Accordance with the Optional Protocol to the Convention on the Rights of the Child on the sale of children, child prostitution and child pornography) Order 2026.",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/si/698/made/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/act/49",
+   "kind": "act",
+   "title": "Social Welfare Act 2026 - Not yet available",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/act/49/enacted/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/act/48",
+   "kind": "act",
+   "title": "National Vehicle and Driver File, Road Traffic and Roads Act 2026 - Not yet available",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/act/48/enacted/en/pdf"
+  },
+  {
+   "source": "IE/Acts",
+   "id": "eli/2026/act/47",
+   "kind": "act",
+   "title": "Gas Safety and Miscellaneous Amendments Act 2026 - Not yet available",
+   "date": null,
+   "first_seen": "2026-12-23",
+   "url": "https://www.irishstatutebook.ie/eli/2026/act/47/enacted/en/pdf"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -474,15 +690,6 @@
    "date": "2026-12-21",
    "first_seen": "2026-12-21",
    "url": "https://www.legislation.gov.uk/uksi/2026/1366"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02021R0404-20261221",
-   "kind": "consolidated_version",
-   "title": "Commission Implementing Regulation (EU) 2021/404 of 24 March 2021 laying down the lists of third countries, territories or zones thereof from which the entry into the Union of animals, germinal products and products of animal origin is permitted in accordance with Regulation (EU) 2016/429 of the European Parliament and of the Council (Text with EEA relevance)",
-   "date": "2026-12-21",
-   "first_seen": "2026-12-22",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02021R0404-20261221"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -866,7 +1073,7 @@
    "source": "IE/Acts",
    "id": "eli/2026/act/44",
    "kind": "act",
-   "title": "Health Insurance (Amendment) Act 2026 - Not yet available",
+   "title": "Health Insurance (Amendment) Act 2026 - HTML version not yet available",
    "date": null,
    "first_seen": "2026-12-17",
    "url": "https://www.irishstatutebook.ie/eli/2026/act/44/enacted/en/pdf"
@@ -1122,15 +1329,6 @@
    "date": null,
    "first_seen": "2026-12-16",
    "url": "https://www.irishstatutebook.ie/eli/2026/si/655/made/en/html"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02025R2347-20261216",
-   "kind": "consolidated_version",
-   "title": "Commission Implementing Regulation (EU) 2025/2347 of 21 November 2025 on the fees and charges levied by the European Union Aviation Safety Agency, and repealing Implementing Regulation (EU) 2019/2153",
-   "date": "2026-12-16",
-   "first_seen": "2026-12-23",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02025R2347-20261216"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -2132,15 +2330,6 @@
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02018R1229-20261207"
   },
   {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02019R0452-20261207",
-   "kind": "consolidated_version",
-   "title": "Regulation (EU) 2019/452 of the European Parliament and of the Council of 19 March 2019 establishing a framework for the screening of foreign direct investments into the Union",
-   "date": "2026-12-07",
-   "first_seen": "2026-12-23",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02019R0452-20261207"
-  },
-  {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1273",
    "kind": "statutory_instrument",
@@ -2400,15 +2589,6 @@
    "date": "2026-12-03",
    "first_seen": "2026-12-03",
    "url": "https://www.legislation.gov.uk/nisr/2026/209"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02012R0965-20261203",
-   "kind": "consolidated_version",
-   "title": "Commission Regulation (EU) No 965/2012 of 5 October 2012 laying down technical requirements and administrative procedures related to air operations pursuant to Regulation (EC) No 216/2008 of the European Parliament and of the Council",
-   "date": "2026-12-03",
-   "first_seen": "2026-12-22",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02012R0965-20261203"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -3990,15 +4170,6 @@
    "seeded": true
   },
   {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02012D0119-20261120",
-   "kind": "consolidated_version",
-   "title": "Commission Implementing Decision of 10 February 2012 laying down rules concerning guidance on the collection of data and on the drawing up of BAT reference documents and on their quality assurance referred to in Directive 2010/75/EU of the European Parliament and of the Council on industrial emissions (notified under document C(2012) 613) (Text with EEA relevance) (2012/119/EU)",
-   "date": "2026-11-20",
-   "first_seen": "2026-12-22",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02012D0119-20261120"
-  },
-  {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1218",
    "kind": "statutory_instrument",
@@ -4143,15 +4314,6 @@
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02019R2090-20261119"
   },
   {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02017R0117-20261119",
-   "kind": "consolidated_version",
-   "title": "Commission Delegated Regulation (EU) 2017/117 of 5 September 2016 establishing fisheries conservation measures for the protection of the marine environment in the Baltic Sea and repealing Delegated Regulation (EU) 2015/1778",
-   "date": "2026-11-19",
-   "first_seen": "2026-11-25",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02017R0117-20261119"
-  },
-  {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1210",
    "kind": "statutory_instrument",
@@ -4222,15 +4384,6 @@
    "date": "2026-11-18",
    "first_seen": "2026-11-21",
    "url": "https://www.legislation.gov.uk/nisr/2026/190"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02011R0010-20261118",
-   "kind": "consolidated_version",
-   "title": "Commission Regulation (EU) No 10/2011 of 14 January 2011 on plastic materials and articles intended to come into contact with food (Text with EEA relevance)",
-   "date": "2026-11-18",
-   "first_seen": "2026-12-22",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011R0010-20261118"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -4476,15 +4629,6 @@
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02022O0912-20261114"
   },
   {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02022D0911-20261114",
-   "kind": "consolidated_version",
-   "title": "Decision (EU) 2022/911 of the European Central Bank of 19 April 2022 concerning the terms and conditions of TARGET-ECB and repealing Decision ECB/2007/7 (ECB/2022/22)",
-   "date": "2026-11-14",
-   "first_seen": "2026-12-23",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02022D0911-20261114"
-  },
-  {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1192",
    "kind": "statutory_instrument",
@@ -4528,15 +4672,6 @@
    "date": "2026-11-13",
    "first_seen": "2026-11-21",
    "url": "https://www.legislation.gov.uk/ssi/2026/341"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02024D2207-20261113",
-   "kind": "consolidated_version",
-   "title": "Commission Implementing Decision (EU) 2024/2207 of 29 August 2024 concerning certain emergency measures relating to sheep pox and goat pox in Greece (notified under document C(2024) 6222) (Only the Greek text is authentic) (Text with EEA relevance)",
-   "date": "2026-11-13",
-   "first_seen": "2026-12-23",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024D2207-20261113"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -4648,15 +4783,6 @@
   },
   {
    "source": "EU/ConsolidatedLegislation",
-   "id": "02015R1998-20261112",
-   "kind": "consolidated_version",
-   "title": "Commission Implementing Regulation (EU) 2015/1998 of 5 November 2015 laying down detailed measures for the implementation of the common basic standards on aviation security (Text with EEA relevance)",
-   "date": "2026-11-12",
-   "first_seen": "2026-12-22",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02015R1998-20261112"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
    "id": "02017R0587-20261112",
    "kind": "consolidated_version",
    "title": "Commission Delegated Regulation (EU) 2017/587 of 14 July 2016 supplementing Regulation (EU) No 600/2014 of the European Parliament and of the Council on markets in financial instruments with regard to regulatory technical standards on transparency requirements for trading venues and investment firms in respect of shares, depositary receipts, exchange-traded funds, certificates and other similar f…",
@@ -4726,24 +4852,6 @@
    "date": "2026-11-11",
    "first_seen": "2026-11-21",
    "url": "https://www.legislation.gov.uk/nisr/2026/186"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02023R1542-20261111",
-   "kind": "consolidated_version",
-   "title": "Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (Text with EEA relevance)",
-   "date": "2026-11-11",
-   "first_seen": "2026-12-23",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1542-20261111"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02021D1182-20261111",
-   "kind": "consolidated_version",
-   "title": "Commission Implementing Decision (EU) 2021/1182 of 16 July 2021 on the harmonised standards for medical devices drafted in support of Regulation (EU) 2017/745 of the European Parliament and of the Council",
-   "date": "2026-11-11",
-   "first_seen": "2026-12-16",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02021D1182-20261111"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -4879,15 +4987,6 @@
    "date": "2026-11-09",
    "first_seen": "2026-11-21",
    "url": "https://www.legislation.gov.uk/ssi/2026/330"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02017R0745-20261109",
-   "kind": "consolidated_version",
-   "title": "Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices, amending Directive 2001/83/EC, Regulation (EC) No 178/2002 and Regulation (EC) No 1223/2009 and repealing Council Directives 90/385/EEC and 93/42/EEC (Text with EEA relevance)",
-   "date": "2026-11-09",
-   "first_seen": "2026-11-20",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02017R0745-20261109"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -5098,15 +5197,6 @@
   },
   {
    "source": "EU/ConsolidatedLegislation",
-   "id": "02024D1641-20261105",
-   "kind": "consolidated_version",
-   "title": "Council Implementing Decision (EU) 2024/1641 of 24 May 2024 authorising Romania to apply special measures derogating from Article 26(1), point (a), and Article 168 of Directive 2006/112/EC on the common system of value added tax",
-   "date": "2026-11-05",
-   "first_seen": "2026-12-23",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024D1641-20261105"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
    "id": "02025R1272-20261105",
    "kind": "consolidated_version",
    "title": "Commission Implementing Regulation (EU) 2025/1272 of 6 May 2025 laying down rules for the application of Regulation (EU) No 1308/2013 of the European Parliament and of the Council with regard to the electronic system for agricultural non-customs formalities (ELAN)",
@@ -5131,15 +5221,6 @@
    "date": "2026-11-05",
    "first_seen": "2026-11-20",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02002R0881-20261105"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02018D0485-20261104",
-   "kind": "consolidated_version",
-   "title": "Council Implementing Decision (EU) 2018/485 of 19 March 2018 authorising Denmark to apply a special measure derogating from Article 75 of Directive 2006/112/EC on the common system of value added tax",
-   "date": "2026-11-04",
-   "first_seen": "2026-12-22",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02018D0485-20261104"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -5482,15 +5563,6 @@
    "date": "2026-10-21",
    "first_seen": "2026-11-20",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R0265-20261021"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02026D2331-20261016",
-   "kind": "consolidated_version",
-   "title": "Political and Security Committee Decision (CFSP) 2026/2331 of 13 October 2026 on the appointment of the Head of the Civilian Pillar of the European Union Support Mission in Lebanon (EUSM Lebanon) (EUSM Lebanon/1/2026)",
-   "date": "2026-10-16",
-   "first_seen": "2026-11-20",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02026D2331-20261016"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -5926,24 +5998,6 @@
   },
   {
    "source": "EU/ConsolidatedLegislation",
-   "id": "02011R0540-20261001",
-   "kind": "consolidated_version",
-   "title": "Commission Implementing Regulation (EU) No 540/2011 of 25 May 2011 implementing Regulation (EC) No 1107/2009 of the European Parliament and of the Council as regards the list of approved active substances (Text with EEA relevance)",
-   "date": "2026-10-01",
-   "first_seen": "2026-12-10",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011R0540-20261001"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02025R0524-20261001",
-   "kind": "consolidated_version",
-   "title": "Commission Implementing Regulation (EU) 2025/524 of 20 March 2025 granting a Union authorisation for the biocidal product family Sodium hypochlorite Liquid disinfectant biocidal product family in accordance with Regulation (EU) No 528/2012 of the European Parliament and of the Council (Text with EEA relevance)",
-   "date": "2026-10-01",
-   "first_seen": "2026-12-10",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02025R0524-20261001"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
    "id": "02013D0354-20261001",
    "kind": "consolidated_version",
    "title": "Council Decision 2013/354/CFSP of 3 July 2013 on the European Union Police Mission for the Palestinian Territories (EUPOL COPPS)",
@@ -6043,15 +6097,6 @@
   },
   {
    "source": "EU/ConsolidatedLegislation",
-   "id": "02005L0029-20260927",
-   "kind": "consolidated_version",
-   "title": "Directive 2005/29/EC of the European Parliament and of the Council of 11 May 2005 concerning unfair business-to-consumer commercial practices in the internal market and amending Council Directive 84/450/EEC, Directives 97/7/EC, 98/27/EC and 2002/65/EC of the European Parliament and of the Council and Regulation (EC) No 2006/2004 of the European Parliament and of the Council (Unfair Commercial Pra…",
-   "date": "2026-09-27",
-   "first_seen": "2026-11-20",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02005L0029-20260927"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
    "id": "02024D2643-20260924",
    "kind": "consolidated_version",
    "title": "Council Decision (CFSP) 2024/2643 of 8 October 2024 concerning restrictive measures in view of Russia’s destabilising activities",
@@ -6117,8 +6162,8 @@
  "state": {
   "IE/Acts": {
    "seen": {
-    "eli/2026/act": "1-46",
-    "eli/2026/si": "1-697"
+    "eli/2026/act": "1-49",
+    "eli/2026/si": "1-716"
    }
   }
  }
