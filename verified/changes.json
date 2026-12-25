@@ -13,7 +13,7 @@
   "modified": "This fork of legal-sources was modified by Fraser Matcham from 20 November 2026."
  },
  "schema_version": 1,
- "generated_at": "2026-12-24T21:21:30Z",
+ "generated_at": "2026-12-25T11:39:49Z",
  "window_days": 90,
  "sources": {
   "EU/ConsolidatedLegislation": {
@@ -37,9 +37,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-24T21:21:30Z",
-   "last_success": "2026-12-24T21:21:30Z",
-   "items_count": 140
+   "checked_at": "2026-12-25T11:39:49Z",
+   "last_success": "2026-12-25T11:39:49Z",
+   "items_count": 138
   },
   "IE/Acts": {
    "name": "Irish Statute Database",
@@ -60,8 +60,8 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-24T21:21:30Z",
-   "last_success": "2026-12-24T21:21:30Z",
+   "checked_at": "2026-12-25T11:39:49Z",
+   "last_success": "2026-12-25T11:39:49Z",
    "items_count": 180
   },
   "UK/LegislationGovUK": {
@@ -88,14 +88,14 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-24T21:21:30Z",
-   "last_success": "2026-12-24T21:21:30Z",
+   "checked_at": "2026-12-25T11:39:49Z",
+   "last_success": "2026-12-25T11:39:49Z",
    "items_count": 347
   }
  },
  "skipped": {},
  "truncated": false,
- "items_count": 667,
+ "items_count": 665,
  "items": [
   {
    "source": "UK/LegislationGovUK",
@@ -699,15 +699,6 @@
    "date": "2026-12-21",
    "first_seen": "2026-12-21",
    "url": "https://www.legislation.gov.uk/uksi/2026/1366"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02021R0404-20261221",
-   "kind": "consolidated_version",
-   "title": "Commission Implementing Regulation (EU) 2021/404 of 24 March 2021 laying down the lists of third countries, territories or zones thereof from which the entry into the Union of animals, germinal products and products of animal origin is permitted in accordance with Regulation (EU) 2016/429 of the European Parliament and of the Council (Text with EEA relevance)",
-   "date": "2026-12-21",
-   "first_seen": "2026-12-24",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02021R0404-20261221"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -3069,15 +3060,6 @@
   },
   {
    "source": "EU/ConsolidatedLegislation",
-   "id": "02015O0035-20261130",
-   "kind": "consolidated_version",
-   "title": "Guideline (EU) 2016/65 of the European Central Bank of 18 November 2015 on the valuation haircuts applied in the implementation of the Eurosystem monetary policy framework (ECB/2015/35)",
-   "date": "2026-11-30",
-   "first_seen": "2026-12-24",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02015O0035-20261130"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
    "id": "02020R0683-20261129",
    "kind": "consolidated_version",
    "title": "Commission Implementing Regulation (EU) 2020/683 of 15 April 2020 implementing Regulation (EU) 2018/858 of the European Parliament and of the Council with regards to the administrative requirements for the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles",
@@ -4341,6 +4323,15 @@
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02019R2090-20261119"
   },
   {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02017R0117-20261119",
+   "kind": "consolidated_version",
+   "title": "Commission Delegated Regulation (EU) 2017/117 of 5 September 2016 establishing fisheries conservation measures for the protection of the marine environment in the Baltic Sea and repealing Delegated Regulation (EU) 2015/1778",
+   "date": "2026-11-19",
+   "first_seen": "2026-12-25",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02017R0117-20261119"
+  },
+  {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1210",
    "kind": "statutory_instrument",
@@ -4881,6 +4872,15 @@
    "url": "https://www.legislation.gov.uk/nisr/2026/186"
   },
   {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02021D1182-20261111",
+   "kind": "consolidated_version",
+   "title": "Commission Implementing Decision (EU) 2021/1182 of 16 July 2021 on the harmonised standards for medical devices drafted in support of Regulation (EU) 2017/745 of the European Parliament and of the Council",
+   "date": "2026-11-11",
+   "first_seen": "2026-12-25",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02021D1182-20261111"
+  },
+  {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1178",
    "kind": "statutory_instrument",
@@ -4942,15 +4942,6 @@
    "date": "2026-11-10",
    "first_seen": "2026-12-16",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02022D1668-20261110"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02021D1195-20261110",
-   "kind": "consolidated_version",
-   "title": "Commission Implementing Decision (EU) 2021/1195 of 19 July 2021 on the harmonised standards for in vitro diagnostic medical devices drafted in support of Regulation (EU) 2017/746 of the European Parliament and of the Council",
-   "date": "2026-11-10",
-   "first_seen": "2026-12-16",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02021D1195-20261110"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -5017,6 +5008,15 @@
   },
   {
    "source": "EU/ConsolidatedLegislation",
+   "id": "02017R0745-20261109",
+   "kind": "consolidated_version",
+   "title": "Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices, amending Directive 2001/83/EC, Regulation (EC) No 178/2002 and Regulation (EC) No 1223/2009 and repealing Council Directives 90/385/EEC and 93/42/EEC (Text with EEA relevance)",
+   "date": "2026-11-09",
+   "first_seen": "2026-12-25",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02017R0745-20261109"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
    "id": "02008R1333-20261108",
    "kind": "consolidated_version",
    "title": "Regulation (EC) No 1333/2008 of the European Parliament and of the Council of 16 December 2008 on food additives (Text with EEA relevance)",
@@ -5068,15 +5068,6 @@
    "date": "2026-11-06",
    "first_seen": "2026-11-21",
    "url": "https://www.legislation.gov.uk/nia/2026/10"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02019R0287-20261106",
-   "kind": "consolidated_version",
-   "title": "Regulation (EU) 2019/287 of the European Parliament and of the Council of 13 February 2019 implementing bilateral safeguard clauses and other mechanisms allowing for the temporary withdrawal of preferences in certain trade agreements concluded between the European Union and third countries",
-   "date": "2026-11-06",
-   "first_seen": "2026-12-01",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02019R0287-20261106"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -5224,15 +5215,6 @@
   },
   {
    "source": "EU/ConsolidatedLegislation",
-   "id": "02024D1641-20261105",
-   "kind": "consolidated_version",
-   "title": "Council Implementing Decision (EU) 2024/1641 of 24 May 2024 authorising Romania to apply special measures derogating from Article 26(1), point (a), and Article 168 of Directive 2006/112/EC on the common system of value added tax",
-   "date": "2026-11-05",
-   "first_seen": "2026-12-24",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024D1641-20261105"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
    "id": "02025R1272-20261105",
    "kind": "consolidated_version",
    "title": "Commission Implementing Regulation (EU) 2025/1272 of 6 May 2025 laying down rules for the application of Regulation (EU) No 1308/2013 of the European Parliament and of the Council with regard to the electronic system for agricultural non-customs formalities (ELAN)",
@@ -5257,15 +5239,6 @@
    "date": "2026-11-05",
    "first_seen": "2026-11-20",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02002R0881-20261105"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02018D0485-20261104",
-   "kind": "consolidated_version",
-   "title": "Council Implementing Decision (EU) 2018/485 of 19 March 2018 authorising Denmark to apply a special measure derogating from Article 75 of Directive 2006/112/EC on the common system of value added tax",
-   "date": "2026-11-04",
-   "first_seen": "2026-12-24",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02018D0485-20261104"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -6040,6 +6013,15 @@
    "date": "2026-10-01",
    "first_seen": "2026-11-20",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02026D0582-20261001"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02011R0540-20261001",
+   "kind": "consolidated_version",
+   "title": "Commission Implementing Regulation (EU) No 540/2011 of 25 May 2011 implementing Regulation (EC) No 1107/2009 of the European Parliament and of the Council as regards the list of approved active substances (Text with EEA relevance)",
+   "date": "2026-10-01",
+   "first_seen": "2026-12-25",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011R0540-20261001"
   },
   {
    "source": "EU/ConsolidatedLegislation",
