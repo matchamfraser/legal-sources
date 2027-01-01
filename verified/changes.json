@@ -13,7 +13,7 @@
   "modified": "This fork of legal-sources was modified by Fraser Matcham from 20 November 2026."
  },
  "schema_version": 1,
- "generated_at": "2026-12-31T21:58:55Z",
+ "generated_at": "2027-01-01T12:58:27Z",
  "window_days": 90,
  "sources": {
   "EU/ConsolidatedLegislation": {
@@ -37,9 +37,9 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-31T21:58:55Z",
-   "last_success": "2026-12-31T21:58:55Z",
-   "items_count": 134
+   "checked_at": "2027-01-01T12:58:27Z",
+   "last_success": "2027-01-01T12:58:27Z",
+   "items_count": 164
   },
   "IE/Acts": {
    "name": "Irish Statute Database",
@@ -60,8 +60,8 @@
    "review_by": "2027-05-20",
    "ok": true,
    "error": null,
-   "checked_at": "2026-12-31T21:58:55Z",
-   "last_success": "2026-12-31T21:58:55Z",
+   "checked_at": "2027-01-01T12:58:27Z",
+   "last_success": "2027-01-01T12:58:27Z",
    "items_count": 180
   },
   "UK/LegislationGovUK": {
@@ -88,15 +88,159 @@
    "review_by": "2027-05-20",
    "ok": false,
    "error": "the publisher answered with status 503",
-   "checked_at": "2026-12-31T21:58:55Z",
+   "checked_at": "2027-01-01T12:58:27Z",
    "last_success": "2026-12-31T12:31:03Z",
    "items_count": 347
   }
  },
  "skipped": {},
  "truncated": false,
- "items_count": 661,
+ "items_count": 691,
  "items": [
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02021A0430(01)-20270101",
+   "kind": "consolidated_version",
+   "title": "Trade and Cooperation Agreement between the European Union and the European Atomic Energy Community, of the one part, and the United Kingdom of Great Britain and Northern Ireland, of the other part",
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02021A0430%2801%29-20270101"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "01987R2658-20270101",
+   "kind": "consolidated_version",
+   "title": "Council Regulation (EEC) No 2658/87 of 23 July 1987 on the tariff and statistical nomenclature and on the Common Customs Tariff",
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01987R2658-20270101"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02025R1569-20270101",
+   "kind": "consolidated_version",
+   "title": "Commission Implementing Regulation (EU) 2025/1569 of 29 July 2025 laying down rules for the application of Regulation (EU) No 910/2014 of the European Parliament and of the Council as regards qualified electronic attestations of attributes and electronic attestations of attributes provided by or on behalf of a public sector body responsible for an authentic source",
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02025R1569-20270101"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02008R1272-20270101",
+   "kind": "consolidated_version",
+   "title": "Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006 (Text with EEA relevance)",
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02008R1272-20270101"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02019R1122-20270101",
+   "kind": "consolidated_version",
+   "title": "Commission Delegated Regulation (EU) 2019/1122 of 12 March 2019 supplementing Directive 2003/87/EC of the European Parliament and of the Council as regards the functioning of the Union Registry (Text with EEA relevance)",
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02019R1122-20270101"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02003R1059-20270101",
+   "kind": "consolidated_version",
+   "title": "Regulation (EC) No 1059/2003 of the European Parliament and of the Council of 26 May 2003 on the establishment of a common classification of territorial units for statistics (NUTS)",
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02003R1059-20270101"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02012R0978-20270101",
+   "kind": "consolidated_version",
+   "title": "Regulation (EU) No 978/2012 of the European Parliament and of the Council of 25 October 2012 applying a scheme of generalised tariff preferences and repealing Council Regulation (EC) No 732/2008",
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02012R0978-20270101"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02021O0830-20270101",
+   "kind": "consolidated_version",
+   "title": "Guideline (EU) 2021/830 of the European Central Bank of 26 March 2021 on balance sheet item statistics and interest rate statistics of monetary financial institutions (ECB/2021/11)",
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02021O0830-20270101"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02015R0758-20270101",
+   "kind": "consolidated_version",
+   "title": "Regulation (EU) 2015/758 of the European Parliament and of the Council of 29 April 2015 concerning type-approval requirements for the deployment of the eCall in-vehicle system based on the 112 service and amending Directive 2007/46/EC",
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02015R0758-20270101"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02013R0575-20270101",
+   "kind": "consolidated_version",
+   "title": "Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and amending Regulation (EU) No 648/2012 (Text with EEA relevance)",
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02013R0575-20270101"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02011R0349-20270101",
+   "kind": "consolidated_version",
+   "title": "Commission Regulation (EU) No 349/2011 of 11 April 2011 implementing Regulation (EC) No 1338/2008 of the European Parliament and of the Council on Community statistics on public health and health and safety at work, as regards statistics on accidents at work (Text with EEA relevance)",
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011R0349-20270101"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02025R0202-20270101",
+   "kind": "consolidated_version",
+   "title": "Council Regulation (EU) 2025/202 of 30 January 2025 fixing for 2025 and 2026 the fishing opportunities for certain fish stocks, applicable in Union waters and, for Union fishing vessels, in certain non-Union waters, and amending Regulation (EU) 2024/257 as regards fishing opportunities for 2025",
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02025R0202-20270101"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02020R0194-20270101",
+   "kind": "consolidated_version",
+   "title": "Commission Implementing Regulation (EU) 2020/194 of 12 February 2020 laying down detailed rules for the application of Council Regulation (EU) No 904/2010 as regards the special schemes for taxable persons supplying services to non-taxable persons, making distance sales of goods and certain domestic supplies of goods",
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02020R0194-20270101"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02022R0126-20270101",
+   "kind": "consolidated_version",
+   "title": "Commission Delegated Regulation (EU) 2022/126 of 7 December 2021 supplementing Regulation (EU) 2021/2115 of the European Parliament and of the Council with additional requirements for certain types of intervention specified by Member States in their CAP Strategic Plans for the period 2023 to 2027 under that Regulation as well as rules on the ratio for the good agricultural and environmental condi…",
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02022R0126-20270101"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02006L0112-20270101",
+   "kind": "consolidated_version",
+   "title": "Council Directive 2006/112/EC of 28 November 2006 on the common system of value added tax",
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02006L0112-20270101"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02015R0063-20270101",
+   "kind": "consolidated_version",
+   "title": "Commission Delegated Regulation (EU) 2015/63 of 21 October 2014 supplementing Directive 2014/59/EU of the European Parliament and of the Council with regard to ex ante contributions to resolution financing arrangements",
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02015R0063-20270101"
+  },
   {
    "source": "EU/ConsolidatedLegislation",
    "id": "02022R0918-20261231",
@@ -717,6 +861,15 @@
    "date": "2026-12-21",
    "first_seen": "2026-12-21",
    "url": "https://www.legislation.gov.uk/uksi/2026/1366"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02021R0404-20261221",
+   "kind": "consolidated_version",
+   "title": "Commission Implementing Regulation (EU) 2021/404 of 24 March 2021 laying down the lists of third countries, territories or zones thereof from which the entry into the Union of animals, germinal products and products of animal origin is permitted in accordance with Regulation (EU) 2016/429 of the European Parliament and of the Council (Text with EEA relevance)",
+   "date": "2026-12-21",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02021R0404-20261221"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -1374,6 +1527,15 @@
    "date": null,
    "first_seen": "2026-12-16",
    "url": "https://www.irishstatutebook.ie/eli/2026/si/655/made/en/html"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02025R2347-20261216",
+   "kind": "consolidated_version",
+   "title": "Commission Implementing Regulation (EU) 2025/2347 of 21 November 2025 on the fees and charges levied by the European Union Aviation Safety Agency, and repealing Implementing Regulation (EU) 2019/2153",
+   "date": "2026-12-16",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02025R2347-20261216"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -2402,6 +2564,15 @@
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02018R1229-20261207"
   },
   {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02019R0452-20261207",
+   "kind": "consolidated_version",
+   "title": "Regulation (EU) 2019/452 of the European Parliament and of the Council of 19 March 2019 establishing a framework for the screening of foreign direct investments into the Union",
+   "date": "2026-12-07",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02019R0452-20261207"
+  },
+  {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1273",
    "kind": "statutory_instrument",
@@ -3165,6 +3336,15 @@
    "date": "2026-11-30",
    "first_seen": "2026-12-29",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014O0060-20261130"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02015O0035-20261130",
+   "kind": "consolidated_version",
+   "title": "Guideline (EU) 2016/65 of the European Central Bank of 18 November 2015 on the valuation haircuts applied in the implementation of the Eurosystem monetary policy framework (ECB/2015/35)",
+   "date": "2026-11-30",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02015O0035-20261130"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -4341,6 +4521,15 @@
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02021R0821-20261120"
   },
   {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02012D0119-20261120",
+   "kind": "consolidated_version",
+   "title": "Commission Implementing Decision of 10 February 2012 laying down rules concerning guidance on the collection of data and on the drawing up of BAT reference documents and on their quality assurance referred to in Directive 2010/75/EU of the European Parliament and of the Council on industrial emissions (notified under document C(2012) 613) (Text with EEA relevance) (2012/119/EU)",
+   "date": "2026-11-20",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02012D0119-20261120"
+  },
+  {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1218",
    "kind": "statutory_instrument",
@@ -4564,6 +4753,15 @@
    "date": "2026-11-18",
    "first_seen": "2026-11-21",
    "url": "https://www.legislation.gov.uk/nisr/2026/190"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02011R0010-20261118",
+   "kind": "consolidated_version",
+   "title": "Commission Regulation (EU) No 10/2011 of 14 January 2011 on plastic materials and articles intended to come into contact with food (Text with EEA relevance)",
+   "date": "2026-11-18",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02011R0010-20261118"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -4809,6 +5007,15 @@
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02022O0912-20261114"
   },
   {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02022D0911-20261114",
+   "kind": "consolidated_version",
+   "title": "Decision (EU) 2022/911 of the European Central Bank of 19 April 2022 concerning the terms and conditions of TARGET-ECB and repealing Decision ECB/2007/7 (ECB/2022/22)",
+   "date": "2026-11-14",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02022D0911-20261114"
+  },
+  {
    "source": "UK/LegislationGovUK",
    "id": "uksi/2026/1192",
    "kind": "statutory_instrument",
@@ -4852,6 +5059,15 @@
    "date": "2026-11-13",
    "first_seen": "2026-11-21",
    "url": "https://www.legislation.gov.uk/ssi/2026/341"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02024D2207-20261113",
+   "kind": "consolidated_version",
+   "title": "Commission Implementing Decision (EU) 2024/2207 of 29 August 2024 concerning certain emergency measures relating to sheep pox and goat pox in Greece (notified under document C(2024) 6222) (Only the Greek text is authentic) (Text with EEA relevance)",
+   "date": "2026-11-13",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024D2207-20261113"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -4963,6 +5179,15 @@
   },
   {
    "source": "EU/ConsolidatedLegislation",
+   "id": "02015R1998-20261112",
+   "kind": "consolidated_version",
+   "title": "Commission Implementing Regulation (EU) 2015/1998 of 5 November 2015 laying down detailed measures for the implementation of the common basic standards on aviation security (Text with EEA relevance)",
+   "date": "2026-11-12",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02015R1998-20261112"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
    "id": "02025R1155-20261112",
    "kind": "consolidated_version",
    "title": "Commission Delegated Regulation (EU) 2025/1155 of 12 June 2025 supplementing Regulation (EU) No 600/2014 of the European Parliament and of the Council with regard to regulatory technical standards specifying the input and output data of consolidated tapes, the synchronisation of business clocks and the revenue redistribution by the consolidated tape provider for shares and ETFs, and repealing Com…",
@@ -5044,6 +5269,15 @@
   },
   {
    "source": "EU/ConsolidatedLegislation",
+   "id": "02023R1542-20261111",
+   "kind": "consolidated_version",
+   "title": "Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (Text with EEA relevance)",
+   "date": "2026-11-11",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02023R1542-20261111"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
    "id": "02021D1182-20261111",
    "kind": "consolidated_version",
    "title": "Commission Implementing Decision (EU) 2021/1182 of 16 July 2021 on the harmonised standards for medical devices drafted in support of Regulation (EU) 2017/745 of the European Parliament and of the Council",
@@ -5113,6 +5347,15 @@
    "date": "2026-11-10",
    "first_seen": "2026-12-16",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02022D1668-20261110"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02021D1195-20261110",
+   "kind": "consolidated_version",
+   "title": "Commission Implementing Decision (EU) 2021/1195 of 19 July 2021 on the harmonised standards for in vitro diagnostic medical devices drafted in support of Regulation (EU) 2017/746 of the European Parliament and of the Council",
+   "date": "2026-11-10",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02021D1195-20261110"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -5248,6 +5491,15 @@
    "date": "2026-11-06",
    "first_seen": "2026-11-21",
    "url": "https://www.legislation.gov.uk/nia/2026/10"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02019R0287-20261106",
+   "kind": "consolidated_version",
+   "title": "Regulation (EU) 2019/287 of the European Parliament and of the Council of 13 February 2019 implementing bilateral safeguard clauses and other mechanisms allowing for the temporary withdrawal of preferences in certain trade agreements concluded between the European Union and third countries",
+   "date": "2026-11-06",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02019R0287-20261106"
   },
   {
    "source": "UK/LegislationGovUK",
@@ -5395,6 +5647,15 @@
   },
   {
    "source": "EU/ConsolidatedLegislation",
+   "id": "02024D1641-20261105",
+   "kind": "consolidated_version",
+   "title": "Council Implementing Decision (EU) 2024/1641 of 24 May 2024 authorising Romania to apply special measures derogating from Article 26(1), point (a), and Article 168 of Directive 2006/112/EC on the common system of value added tax",
+   "date": "2026-11-05",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024D1641-20261105"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
    "id": "02025R1272-20261105",
    "kind": "consolidated_version",
    "title": "Commission Implementing Regulation (EU) 2025/1272 of 6 May 2025 laying down rules for the application of Regulation (EU) No 1308/2013 of the European Parliament and of the Council with regard to the electronic system for agricultural non-customs formalities (ELAN)",
@@ -5419,6 +5680,15 @@
    "date": "2026-11-05",
    "first_seen": "2026-11-20",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02002R0881-20261105"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
+   "id": "02018D0485-20261104",
+   "kind": "consolidated_version",
+   "title": "Council Implementing Decision (EU) 2018/485 of 19 March 2018 authorising Denmark to apply a special measure derogating from Article 75 of Directive 2006/112/EC on the common system of value added tax",
+   "date": "2026-11-04",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02018D0485-20261104"
   },
   {
    "source": "EU/ConsolidatedLegislation",
@@ -5782,6 +6052,15 @@
   },
   {
    "source": "EU/ConsolidatedLegislation",
+   "id": "02026D2331-20261016",
+   "kind": "consolidated_version",
+   "title": "Political and Security Committee Decision (CFSP) 2026/2331 of 13 October 2026 on the appointment of the Head of the Civilian Pillar of the European Union Support Mission in Lebanon (EUSM Lebanon) (EUSM Lebanon/1/2026)",
+   "date": "2026-10-16",
+   "first_seen": "2027-01-01",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02026D2331-20261016"
+  },
+  {
+   "source": "EU/ConsolidatedLegislation",
    "id": "02026D1108-20261016",
    "kind": "consolidated_version",
    "title": "Commission Implementing Decision (EU) 2026/1108 of 13 May 2026 concerning certain emergency measures relating to sheep pox and goat pox in Romania and repealing Implementing Decision (EU) 2026/1015 and Implementing Decision (EU) 2025/2415 (notified under document C(2026) 3323) (Only the Romanian text is authentic) (Text with EEA relevance)",
@@ -6076,15 +6355,6 @@
    "date": "2026-10-04",
    "first_seen": "2026-11-20",
    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02017R0373-20261004"
-  },
-  {
-   "source": "EU/ConsolidatedLegislation",
-   "id": "02025D0165-20261002",
-   "kind": "consolidated_version",
-   "title": "Commission Implementing Decision (EU) 2025/165 of 30 January 2025 on the harmonised standards for pressure equipment drafted in support of Directive 2014/68/EU of the European Parliament and of the Council (Text with EEA relevance)",
-   "date": "2026-10-02",
-   "first_seen": "2026-11-20",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02025D0165-20261002"
   }
  ],
  "state": {
